@@ -1,0 +1,20 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+ENTITY DemuxThenElse IS
+	PORT(input: IN STD_LOGIC;
+			control: IN STD_LOGIC_VECTOR(0 to 1);
+			output: OUT STD_LOGIC_VECTOR(0 to 3));
+END;
+ARCHITECTURE s OF DemuxThenElse IS
+BEGIN
+	if control ="00" then
+		output(0)<=input;
+	else if control ="01" then
+		output(1)<=input;
+	else if control = "10" then
+		output(2)<=input;
+	else if control = "11" then
+		output(3)<=input;
+	else
+	end if;
+END s;

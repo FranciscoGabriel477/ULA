@@ -1,0 +1,129 @@
+|Calculadora
+A[0] => FA:ent0.a
+A[1] => FA:ent1.a
+A[2] => FA:ent2.a
+A[3] => FA:ent3.a
+A[4] => FA:ent4.a
+A[5] => FA:ent5.a
+A[6] => FA:ent6.a
+A[7] => FA:ent7.a
+B[0] => comb.IN0
+B[1] => comb.IN0
+B[2] => comb.IN0
+B[3] => comb.IN0
+B[4] => comb.IN0
+B[5] => comb.IN0
+B[6] => comb.IN0
+B[7] => comb.IN0
+C => comb.IN1
+C => comb.IN1
+C => comb.IN1
+C => comb.IN1
+C => comb.IN1
+C => comb.IN1
+C => comb.IN1
+C => comb.IN1
+C => FA:ent0.cin
+C => L2.DATAIN
+C => L1.DATAIN
+S[0] <= FA:ent0.s
+S[1] <= FA:ent1.s
+S[2] <= FA:ent2.s
+S[3] <= FA:ent3.s
+S[4] <= FA:ent4.s
+S[5] <= FA:ent5.s
+S[6] <= FA:ent6.s
+S[7] <= FA:ent7.s
+Overflow <= Overflow.DB_MAX_OUTPUT_PORT_TYPE
+L1 <= C.DB_MAX_OUTPUT_PORT_TYPE
+L2 <= C.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora|FA:ent0
+a => s.IN0
+a => cout.IN0
+b => s.IN1
+b => cout.IN1
+cin => s.IN1
+cin => cout.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora|FA:ent1
+a => s.IN0
+a => cout.IN0
+b => s.IN1
+b => cout.IN1
+cin => s.IN1
+cin => cout.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora|FA:ent2
+a => s.IN0
+a => cout.IN0
+b => s.IN1
+b => cout.IN1
+cin => s.IN1
+cin => cout.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora|FA:ent3
+a => s.IN0
+a => cout.IN0
+b => s.IN1
+b => cout.IN1
+cin => s.IN1
+cin => cout.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora|FA:ent4
+a => s.IN0
+a => cout.IN0
+b => s.IN1
+b => cout.IN1
+cin => s.IN1
+cin => cout.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora|FA:ent5
+a => s.IN0
+a => cout.IN0
+b => s.IN1
+b => cout.IN1
+cin => s.IN1
+cin => cout.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora|FA:ent6
+a => s.IN0
+a => cout.IN0
+b => s.IN1
+b => cout.IN1
+cin => s.IN1
+cin => cout.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Calculadora|FA:ent7
+a => s.IN0
+a => cout.IN0
+b => s.IN1
+b => cout.IN1
+cin => s.IN1
+cin => cout.IN1
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+
+

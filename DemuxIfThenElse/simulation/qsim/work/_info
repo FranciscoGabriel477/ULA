@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/francisco-gabriel/Documentos/CircuitosLogicos/DemuxIfThenElse/simulation/qsim
+Edemuxifthenelse
+Z1 w1778421321
+Z2 DPx4 ieee 16 vital_primitives 0 22 G>kiXP8Q9dRClKfK1Zn7j1
+Z3 DPx8 cyclonev 18 cyclonev_atom_pack 0 22 3HQPc5MVbmOPN?>a5EBYj2
+Z4 DPx4 ieee 12 vital_timing 0 22 J>EBealN09f8GzldA[z2>3
+Z5 DPx8 cyclonev 19 cyclonev_components 0 22 jZ]H46BQLgIP5mfRTO`3B1
+Z6 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z7 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+Z8 DPx12 altera_lnsim 23 altera_lnsim_components 0 22 ^Ch;U@;bMk1;>A2B<UV`k2
+!i122 2
+R0
+Z9 8DemuxIfThenElse.vho
+Z10 FDemuxIfThenElse.vho
+l0
+L37 1
+VnA<YJ=aT<YlY=l1iX22mk0
+!s100 ;a6ZVh<]GHDE4J7GJ8`e@0
+Z11 OV;C;2020.1;71
+32
+Z12 !s110 1778421322
+!i10b 1
+Z13 !s108 1778421322.000000
+Z14 !s90 -work|work|DemuxIfThenElse.vho|
+Z15 !s107 DemuxIfThenElse.vho|
+!i113 1
+Z16 o-work work
+Z17 tExplicit 1 CvgOpt 0
+Astructure
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+DEx4 work 15 demuxifthenelse 0 22 nA<YJ=aT<YlY=l1iX22mk0
+!i122 2
+l73
+L45 190
+VB7hR9h_FT1UVP0l8cn3cO1
+!s100 m`aILNZ20XS_KhTJ;GDF:1
+R11
+32
+R12
+!i10b 1
+R13
+R14
+R15
+!i113 1
+R16
+R17
+Edemuxifthenelse_vhd_vec_tst
+Z18 w1778421319
+R6
+R7
+!i122 3
+R0
+Z19 8Waveform.vwf.vht
+Z20 FWaveform.vwf.vht
+l0
+L32 1
+VKB5:WIb3LhP1HK2D80LSd0
+!s100 n07OmK?4T4U^k<ZE1hV7L3
+R11
+32
+R12
+!i10b 1
+R13
+Z21 !s90 -work|work|Waveform.vwf.vht|
+Z22 !s107 Waveform.vwf.vht|
+!i113 1
+R16
+R17
+Ademuxifthenelse_arch
+R6
+R7
+Z23 DEx4 work 27 demuxifthenelse_vhd_vec_tst 0 22 KB5:WIb3LhP1HK2D80LSd0
+!i122 3
+l47
+Z24 L34 51
+Z25 V`:_^]6ga_U63ne[DN[W`52
+Z26 !s100 bX4aaO6mY;>OL1BloihLI3
+R11
+32
+R12
+!i10b 1
+R13
+R21
+R22
+!i113 1
+R16
+R17

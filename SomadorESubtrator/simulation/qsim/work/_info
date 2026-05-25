@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/francisco-gabriel/Documentos/CircuitosLogicos/SomadorESubtrator/simulation/qsim
+Ecalculadora
+Z1 w1778425285
+Z2 DPx4 ieee 16 vital_primitives 0 22 G>kiXP8Q9dRClKfK1Zn7j1
+Z3 DPx8 cyclonev 18 cyclonev_atom_pack 0 22 3HQPc5MVbmOPN?>a5EBYj2
+Z4 DPx4 ieee 12 vital_timing 0 22 J>EBealN09f8GzldA[z2>3
+Z5 DPx8 cyclonev 19 cyclonev_components 0 22 jZ]H46BQLgIP5mfRTO`3B1
+Z6 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z7 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+Z8 DPx12 altera_lnsim 23 altera_lnsim_components 0 22 ^Ch;U@;bMk1;>A2B<UV`k2
+!i122 0
+R0
+Z9 8Calculadora.vho
+Z10 FCalculadora.vho
+l0
+L37 1
+V@;ANXf;7YS2@J]>BL[BU?0
+!s100 jij5[_1^G8DZfAL3VT3UU1
+Z11 OV;C;2020.1;71
+32
+Z12 !s110 1778425286
+!i10b 1
+Z13 !s108 1778425286.000000
+Z14 !s90 -work|work|Calculadora.vho|
+Z15 !s107 Calculadora.vho|
+!i113 1
+Z16 o-work work
+Z17 tExplicit 1 CvgOpt 0
+Astructure
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+DEx4 work 11 calculadora 0 22 @;ANXf;7YS2@J]>BL[BU?0
+!i122 0
+l160
+L80 801
+V8m`WiP<JcRz?:c1BR?>1K3
+!s100 JO0A_6BYFz>UU?j1z=CEL1
+R11
+32
+R12
+!i10b 1
+R13
+R14
+R15
+!i113 1
+R16
+R17
+Ecalculadora_vhd_vec_tst
+Z18 w1778425283
+R6
+R7
+!i122 1
+R0
+Z19 8Waveform.vwf.vht
+Z20 FWaveform.vwf.vht
+l0
+L32 1
+V=<_G4c;Ne>U31[TaNdAUe2
+!s100 bNlVW4TE8o=i1ilT[b4F13
+R11
+32
+Z21 !s110 1778425287
+!i10b 1
+R13
+Z22 !s90 -work|work|Waveform.vwf.vht|
+!s107 Waveform.vwf.vht|
+!i113 1
+R16
+R17
+Acalculadora_arch
+R6
+R7
+DEx4 work 23 calculadora_vhd_vec_tst 0 22 =<_G4c;Ne>U31[TaNdAUe2
+!i122 1
+l55
+L34 256
+V?4cAa;Ai:8z>?eZPS4Hae1
+!s100 U`O8zliSUe;QI;UzoaEZA2
+R11
+32
+R21
+!i10b 1
+R13
+R22
+Z23 !s107 Waveform.vwf.vht|
+!i113 1
+R16
+R17

@@ -1,0 +1,16 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+ENTITY DemuxWhenSelect IS
+	PORT(input: IN STD_LOGIC;
+			control: IN STD_LOGIC_VECTOR(0 to 1);
+			output: OUT STD_LOGIC_VECTOR(0 to 3));
+END;
+ARCHITECTURE s OF DemuxWhenSelect IS
+BEGIN
+	with control select
+		output<= "0001" when "00",
+					"0010" when "01",
+					"0100" when "10",
+					"1000" when "11",
+					"0000" when others;
+END s;

@@ -1,0 +1,11 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+ENTITY Somador IS
+	PORT (A, B, Cin : IN STD_LOGIC;
+	S, Cout : OUT STD_LOGIC);
+END;
+ARCHITECTURE s OF Somador IS
+BEGIN
+	S <= A XOR B XOR Cin;
+C	out <= ((A XOR B) AND Cin) OR (A AND B);
+END s;
