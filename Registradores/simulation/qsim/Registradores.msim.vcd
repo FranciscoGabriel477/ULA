@@ -1,0 +1,1820 @@
+$comment
+	File created using the following command:
+		vcd file Registradores.msim.vcd -direction
+$end
+$date
+	Tue Jul  7 17:04:31 2026
+$end
+$version
+	ModelSim Version 2020.1
+$end
+$timescale
+	1ps
+$end
+
+$scope module registradores_vhd_vec_tst $end
+$var wire 1 ! CLOCK_50 $end
+$var wire 1 " KEY [3] $end
+$var wire 1 # KEY [2] $end
+$var wire 1 $ KEY [1] $end
+$var wire 1 % KEY [0] $end
+$var wire 1 & LEDR [15] $end
+$var wire 1 ' LEDR [14] $end
+$var wire 1 ( LEDR [13] $end
+$var wire 1 ) LEDR [12] $end
+$var wire 1 * LEDR [11] $end
+$var wire 1 + LEDR [10] $end
+$var wire 1 , LEDR [9] $end
+$var wire 1 - LEDR [8] $end
+$var wire 1 . LEDR [7] $end
+$var wire 1 / LEDR [6] $end
+$var wire 1 0 LEDR [5] $end
+$var wire 1 1 LEDR [4] $end
+$var wire 1 2 LEDR [3] $end
+$var wire 1 3 LEDR [2] $end
+$var wire 1 4 LEDR [1] $end
+$var wire 1 5 LEDR [0] $end
+$var wire 1 6 SW [17] $end
+$var wire 1 7 SW [16] $end
+$var wire 1 8 SW [15] $end
+$var wire 1 9 SW [14] $end
+$var wire 1 : SW [13] $end
+$var wire 1 ; SW [12] $end
+$var wire 1 < SW [11] $end
+$var wire 1 = SW [10] $end
+$var wire 1 > SW [9] $end
+$var wire 1 ? SW [8] $end
+$var wire 1 @ SW [7] $end
+$var wire 1 A SW [6] $end
+$var wire 1 B SW [5] $end
+$var wire 1 C SW [4] $end
+$var wire 1 D SW [3] $end
+$var wire 1 E SW [2] $end
+$var wire 1 F SW [1] $end
+$var wire 1 G SW [0] $end
+
+$scope module i1 $end
+$var wire 1 H gnd $end
+$var wire 1 I vcc $end
+$var wire 1 J unknown $end
+$var wire 1 K devoe $end
+$var wire 1 L devclrn $end
+$var wire 1 M devpor $end
+$var wire 1 N ww_devoe $end
+$var wire 1 O ww_devclrn $end
+$var wire 1 P ww_devpor $end
+$var wire 1 Q ww_CLOCK_50 $end
+$var wire 1 R ww_SW [17] $end
+$var wire 1 S ww_SW [16] $end
+$var wire 1 T ww_SW [15] $end
+$var wire 1 U ww_SW [14] $end
+$var wire 1 V ww_SW [13] $end
+$var wire 1 W ww_SW [12] $end
+$var wire 1 X ww_SW [11] $end
+$var wire 1 Y ww_SW [10] $end
+$var wire 1 Z ww_SW [9] $end
+$var wire 1 [ ww_SW [8] $end
+$var wire 1 \ ww_SW [7] $end
+$var wire 1 ] ww_SW [6] $end
+$var wire 1 ^ ww_SW [5] $end
+$var wire 1 _ ww_SW [4] $end
+$var wire 1 ` ww_SW [3] $end
+$var wire 1 a ww_SW [2] $end
+$var wire 1 b ww_SW [1] $end
+$var wire 1 c ww_SW [0] $end
+$var wire 1 d ww_KEY [3] $end
+$var wire 1 e ww_KEY [2] $end
+$var wire 1 f ww_KEY [1] $end
+$var wire 1 g ww_KEY [0] $end
+$var wire 1 h ww_LEDR [15] $end
+$var wire 1 i ww_LEDR [14] $end
+$var wire 1 j ww_LEDR [13] $end
+$var wire 1 k ww_LEDR [12] $end
+$var wire 1 l ww_LEDR [11] $end
+$var wire 1 m ww_LEDR [10] $end
+$var wire 1 n ww_LEDR [9] $end
+$var wire 1 o ww_LEDR [8] $end
+$var wire 1 p ww_LEDR [7] $end
+$var wire 1 q ww_LEDR [6] $end
+$var wire 1 r ww_LEDR [5] $end
+$var wire 1 s ww_LEDR [4] $end
+$var wire 1 t ww_LEDR [3] $end
+$var wire 1 u ww_LEDR [2] $end
+$var wire 1 v ww_LEDR [1] $end
+$var wire 1 w ww_LEDR [0] $end
+$var wire 1 x \~QUARTUS_CREATED_GND~I_combout\ $end
+$var wire 1 y \CLOCK_50~input_o\ $end
+$var wire 1 z \CLOCK_50~inputCLKENA0_outclk\ $end
+$var wire 1 { \KEY[3]~input_o\ $end
+$var wire 1 | \KEY[1]~input_o\ $end
+$var wire 1 } \KEY[2]~input_o\ $end
+$var wire 1 ~ \SW[0]~input_o\ $end
+$var wire 1 !! \KEY[0]~input_o\ $end
+$var wire 1 "! \KEY[0]~inputCLKENA0_outclk\ $end
+$var wire 1 #! \SW[17]~input_o\ $end
+$var wire 1 $! \instancia_pc|estado_atual~0_combout\ $end
+$var wire 1 %! \SW[16]~input_o\ $end
+$var wire 1 &! \instancia_pc|Mux0~0_combout\ $end
+$var wire 1 '! \instancia_po|Decoder0~3_combout\ $end
+$var wire 1 (! \instancia_po|registradores_banco[0][0]~q\ $end
+$var wire 1 )! \instancia_po|Decoder0~2_combout\ $end
+$var wire 1 *! \instancia_po|registradores_banco[1][0]~q\ $end
+$var wire 1 +! \instancia_po|registradores_banco[2][0]~feeder_combout\ $end
+$var wire 1 ,! \instancia_po|Decoder0~1_combout\ $end
+$var wire 1 -! \instancia_po|registradores_banco[2][0]~q\ $end
+$var wire 1 .! \instancia_po|Decoder0~0_combout\ $end
+$var wire 1 /! \instancia_po|registradores_banco[3][0]~q\ $end
+$var wire 1 0! \instancia_po|saida_exibicao~0_combout\ $end
+$var wire 1 1! \instancia_po|Decoder0~6_combout\ $end
+$var wire 1 2! \instancia_po|registradores_banco[6][0]~q\ $end
+$var wire 1 3! \instancia_po|Decoder0~5_combout\ $end
+$var wire 1 4! \instancia_po|registradores_banco[4][0]~q\ $end
+$var wire 1 5! \instancia_po|Decoder0~4_combout\ $end
+$var wire 1 6! \instancia_po|registradores_banco[5][0]~q\ $end
+$var wire 1 7! \instancia_po|Decoder0~7_combout\ $end
+$var wire 1 8! \instancia_po|registradores_banco[7][0]~q\ $end
+$var wire 1 9! \instancia_po|saida_exibicao~1_combout\ $end
+$var wire 1 :! \instancia_po|saida_exibicao~2_combout\ $end
+$var wire 1 ;! \instancia_pc|Equal1~0_combout\ $end
+$var wire 1 <! \SW[1]~input_o\ $end
+$var wire 1 =! \instancia_po|registradores_banco[3][1]~q\ $end
+$var wire 1 >! \instancia_po|registradores_banco[1][1]~q\ $end
+$var wire 1 ?! \instancia_po|registradores_banco[0][1]~q\ $end
+$var wire 1 @! \instancia_po|registradores_banco[2][1]~q\ $end
+$var wire 1 A! \instancia_po|saida_exibicao~3_combout\ $end
+$var wire 1 B! \instancia_po|registradores_banco[6][1]~q\ $end
+$var wire 1 C! \instancia_po|registradores_banco[5][1]~q\ $end
+$var wire 1 D! \instancia_po|registradores_banco[4][1]~q\ $end
+$var wire 1 E! \instancia_po|registradores_banco[7][1]~feeder_combout\ $end
+$var wire 1 F! \instancia_po|registradores_banco[7][1]~q\ $end
+$var wire 1 G! \instancia_po|saida_exibicao~4_combout\ $end
+$var wire 1 H! \instancia_po|saida_exibicao~5_combout\ $end
+$var wire 1 I! \SW[2]~input_o\ $end
+$var wire 1 J! \instancia_po|registradores_banco[3][2]~q\ $end
+$var wire 1 K! \instancia_po|registradores_banco[0][2]~q\ $end
+$var wire 1 L! \instancia_po|registradores_banco[2][2]~q\ $end
+$var wire 1 M! \instancia_po|registradores_banco[1][2]~q\ $end
+$var wire 1 N! \instancia_po|saida_exibicao~6_combout\ $end
+$var wire 1 O! \instancia_po|registradores_banco[4][2]~q\ $end
+$var wire 1 P! \instancia_po|registradores_banco[6][2]~q\ $end
+$var wire 1 Q! \instancia_po|registradores_banco[7][2]~q\ $end
+$var wire 1 R! \instancia_po|registradores_banco[5][2]~q\ $end
+$var wire 1 S! \instancia_po|saida_exibicao~7_combout\ $end
+$var wire 1 T! \instancia_po|saida_exibicao~8_combout\ $end
+$var wire 1 U! \SW[3]~input_o\ $end
+$var wire 1 V! \instancia_po|registradores_banco[6][3]~q\ $end
+$var wire 1 W! \instancia_po|registradores_banco[7][3]~feeder_combout\ $end
+$var wire 1 X! \instancia_po|registradores_banco[7][3]~q\ $end
+$var wire 1 Y! \instancia_po|registradores_banco[5][3]~feeder_combout\ $end
+$var wire 1 Z! \instancia_po|registradores_banco[5][3]~q\ $end
+$var wire 1 [! \instancia_po|registradores_banco[4][3]~q\ $end
+$var wire 1 \! \instancia_po|saida_exibicao~10_combout\ $end
+$var wire 1 ]! \instancia_po|registradores_banco[0][3]~q\ $end
+$var wire 1 ^! \instancia_po|registradores_banco[1][3]~feeder_combout\ $end
+$var wire 1 _! \instancia_po|registradores_banco[1][3]~q\ $end
+$var wire 1 `! \instancia_po|registradores_banco[2][3]~q\ $end
+$var wire 1 a! \instancia_po|registradores_banco[3][3]~q\ $end
+$var wire 1 b! \instancia_po|saida_exibicao~9_combout\ $end
+$var wire 1 c! \instancia_po|saida_exibicao~11_combout\ $end
+$var wire 1 d! \SW[4]~input_o\ $end
+$var wire 1 e! \instancia_po|registradores_banco[4][4]~q\ $end
+$var wire 1 f! \instancia_po|registradores_banco[6][4]~feeder_combout\ $end
+$var wire 1 g! \instancia_po|registradores_banco[6][4]~q\ $end
+$var wire 1 h! \instancia_po|registradores_banco[5][4]~q\ $end
+$var wire 1 i! \instancia_po|registradores_banco[7][4]~feeder_combout\ $end
+$var wire 1 j! \instancia_po|registradores_banco[7][4]~q\ $end
+$var wire 1 k! \instancia_po|saida_exibicao~13_combout\ $end
+$var wire 1 l! \instancia_po|registradores_banco[0][4]~feeder_combout\ $end
+$var wire 1 m! \instancia_po|registradores_banco[0][4]~q\ $end
+$var wire 1 n! \instancia_po|registradores_banco[1][4]~q\ $end
+$var wire 1 o! \instancia_po|registradores_banco[3][4]~q\ $end
+$var wire 1 p! \instancia_po|registradores_banco[2][4]~q\ $end
+$var wire 1 q! \instancia_po|saida_exibicao~12_combout\ $end
+$var wire 1 r! \instancia_po|saida_exibicao~14_combout\ $end
+$var wire 1 s! \SW[5]~input_o\ $end
+$var wire 1 t! \instancia_po|registradores_banco[1][5]~q\ $end
+$var wire 1 u! \instancia_po|registradores_banco[0][5]~q\ $end
+$var wire 1 v! \instancia_po|registradores_banco[2][5]~q\ $end
+$var wire 1 w! \instancia_po|registradores_banco[3][5]~q\ $end
+$var wire 1 x! \instancia_po|saida_exibicao~15_combout\ $end
+$var wire 1 y! \instancia_po|registradores_banco[5][5]~q\ $end
+$var wire 1 z! \instancia_po|registradores_banco[4][5]~q\ $end
+$var wire 1 {! \instancia_po|registradores_banco[7][5]~q\ $end
+$var wire 1 |! \instancia_po|registradores_banco[6][5]~q\ $end
+$var wire 1 }! \instancia_po|saida_exibicao~16_combout\ $end
+$var wire 1 ~! \instancia_po|saida_exibicao~17_combout\ $end
+$var wire 1 !" \SW[6]~input_o\ $end
+$var wire 1 "" \instancia_po|registradores_banco[6][6]~feeder_combout\ $end
+$var wire 1 #" \instancia_po|registradores_banco[6][6]~q\ $end
+$var wire 1 $" \instancia_po|registradores_banco[7][6]~feeder_combout\ $end
+$var wire 1 %" \instancia_po|registradores_banco[7][6]~q\ $end
+$var wire 1 &" \instancia_po|registradores_banco[4][6]~q\ $end
+$var wire 1 '" \instancia_po|registradores_banco[5][6]~q\ $end
+$var wire 1 (" \instancia_po|saida_exibicao~19_combout\ $end
+$var wire 1 )" \instancia_po|registradores_banco[1][6]~q\ $end
+$var wire 1 *" \instancia_po|registradores_banco[0][6]~feeder_combout\ $end
+$var wire 1 +" \instancia_po|registradores_banco[0][6]~q\ $end
+$var wire 1 ," \instancia_po|registradores_banco[2][6]~q\ $end
+$var wire 1 -" \instancia_po|registradores_banco[3][6]~feeder_combout\ $end
+$var wire 1 ." \instancia_po|registradores_banco[3][6]~q\ $end
+$var wire 1 /" \instancia_po|saida_exibicao~18_combout\ $end
+$var wire 1 0" \instancia_po|saida_exibicao~20_combout\ $end
+$var wire 1 1" \SW[7]~input_o\ $end
+$var wire 1 2" \instancia_po|registradores_banco[2][7]~feeder_combout\ $end
+$var wire 1 3" \instancia_po|registradores_banco[2][7]~q\ $end
+$var wire 1 4" \instancia_po|registradores_banco[3][7]~q\ $end
+$var wire 1 5" \instancia_po|registradores_banco[0][7]~q\ $end
+$var wire 1 6" \instancia_po|registradores_banco[1][7]~q\ $end
+$var wire 1 7" \instancia_po|saida_exibicao~21_combout\ $end
+$var wire 1 8" \instancia_po|registradores_banco[5][7]~q\ $end
+$var wire 1 9" \instancia_po|registradores_banco[7][7]~q\ $end
+$var wire 1 :" \instancia_po|registradores_banco[4][7]~q\ $end
+$var wire 1 ;" \instancia_po|registradores_banco[6][7]~feeder_combout\ $end
+$var wire 1 <" \instancia_po|registradores_banco[6][7]~q\ $end
+$var wire 1 =" \instancia_po|saida_exibicao~22_combout\ $end
+$var wire 1 >" \instancia_po|saida_exibicao~23_combout\ $end
+$var wire 1 ?" \SW[8]~input_o\ $end
+$var wire 1 @" \instancia_po|registradores_banco[4][8]~q\ $end
+$var wire 1 A" \instancia_po|registradores_banco[5][8]~feeder_combout\ $end
+$var wire 1 B" \instancia_po|registradores_banco[5][8]~q\ $end
+$var wire 1 C" \instancia_po|registradores_banco[6][8]~feeder_combout\ $end
+$var wire 1 D" \instancia_po|registradores_banco[6][8]~q\ $end
+$var wire 1 E" \instancia_po|registradores_banco[7][8]~feeder_combout\ $end
+$var wire 1 F" \instancia_po|registradores_banco[7][8]~q\ $end
+$var wire 1 G" \instancia_po|saida_exibicao~25_combout\ $end
+$var wire 1 H" \instancia_po|registradores_banco[1][8]~q\ $end
+$var wire 1 I" \instancia_po|registradores_banco[3][8]~feeder_combout\ $end
+$var wire 1 J" \instancia_po|registradores_banco[3][8]~q\ $end
+$var wire 1 K" \instancia_po|registradores_banco[2][8]~q\ $end
+$var wire 1 L" \instancia_po|registradores_banco[0][8]~feeder_combout\ $end
+$var wire 1 M" \instancia_po|registradores_banco[0][8]~q\ $end
+$var wire 1 N" \instancia_po|saida_exibicao~24_combout\ $end
+$var wire 1 O" \instancia_po|saida_exibicao~26_combout\ $end
+$var wire 1 P" \SW[9]~input_o\ $end
+$var wire 1 Q" \instancia_po|registradores_banco[6][9]~q\ $end
+$var wire 1 R" \instancia_po|registradores_banco[5][9]~feeder_combout\ $end
+$var wire 1 S" \instancia_po|registradores_banco[5][9]~q\ $end
+$var wire 1 T" \instancia_po|registradores_banco[4][9]~q\ $end
+$var wire 1 U" \instancia_po|registradores_banco[7][9]~q\ $end
+$var wire 1 V" \instancia_po|saida_exibicao~28_combout\ $end
+$var wire 1 W" \instancia_po|registradores_banco[1][9]~q\ $end
+$var wire 1 X" \instancia_po|registradores_banco[3][9]~q\ $end
+$var wire 1 Y" \instancia_po|registradores_banco[2][9]~q\ $end
+$var wire 1 Z" \instancia_po|registradores_banco[0][9]~q\ $end
+$var wire 1 [" \instancia_po|saida_exibicao~27_combout\ $end
+$var wire 1 \" \instancia_po|saida_exibicao~29_combout\ $end
+$var wire 1 ]" \SW[10]~input_o\ $end
+$var wire 1 ^" \instancia_po|registradores_banco[6][10]~q\ $end
+$var wire 1 _" \instancia_po|registradores_banco[7][10]~q\ $end
+$var wire 1 `" \instancia_po|registradores_banco[4][10]~q\ $end
+$var wire 1 a" \instancia_po|registradores_banco[5][10]~feeder_combout\ $end
+$var wire 1 b" \instancia_po|registradores_banco[5][10]~q\ $end
+$var wire 1 c" \instancia_po|saida_exibicao~31_combout\ $end
+$var wire 1 d" \instancia_po|registradores_banco[0][10]~q\ $end
+$var wire 1 e" \instancia_po|registradores_banco[3][10]~q\ $end
+$var wire 1 f" \instancia_po|registradores_banco[1][10]~q\ $end
+$var wire 1 g" \instancia_po|registradores_banco[2][10]~q\ $end
+$var wire 1 h" \instancia_po|saida_exibicao~30_combout\ $end
+$var wire 1 i" \instancia_po|saida_exibicao~32_combout\ $end
+$var wire 1 j" \SW[11]~input_o\ $end
+$var wire 1 k" \instancia_po|registradores_banco[0][11]~q\ $end
+$var wire 1 l" \instancia_po|registradores_banco[1][11]~q\ $end
+$var wire 1 m" \instancia_po|registradores_banco[2][11]~q\ $end
+$var wire 1 n" \instancia_po|registradores_banco[3][11]~q\ $end
+$var wire 1 o" \instancia_po|saida_exibicao~33_combout\ $end
+$var wire 1 p" \instancia_po|registradores_banco[5][11]~q\ $end
+$var wire 1 q" \instancia_po|registradores_banco[4][11]~q\ $end
+$var wire 1 r" \instancia_po|registradores_banco[6][11]~feeder_combout\ $end
+$var wire 1 s" \instancia_po|registradores_banco[6][11]~q\ $end
+$var wire 1 t" \instancia_po|registradores_banco[7][11]~q\ $end
+$var wire 1 u" \instancia_po|saida_exibicao~34_combout\ $end
+$var wire 1 v" \instancia_po|saida_exibicao~35_combout\ $end
+$var wire 1 w" \SW[12]~input_o\ $end
+$var wire 1 x" \instancia_po|registradores_banco[7][12]~feeder_combout\ $end
+$var wire 1 y" \instancia_po|registradores_banco[7][12]~q\ $end
+$var wire 1 z" \instancia_po|registradores_banco[6][12]~feeder_combout\ $end
+$var wire 1 {" \instancia_po|registradores_banco[6][12]~q\ $end
+$var wire 1 |" \instancia_po|registradores_banco[4][12]~q\ $end
+$var wire 1 }" \instancia_po|registradores_banco[5][12]~q\ $end
+$var wire 1 ~" \instancia_po|saida_exibicao~37_combout\ $end
+$var wire 1 !# \instancia_po|registradores_banco[2][12]~q\ $end
+$var wire 1 "# \instancia_po|registradores_banco[3][12]~q\ $end
+$var wire 1 ## \instancia_po|registradores_banco[1][12]~q\ $end
+$var wire 1 $# \instancia_po|registradores_banco[0][12]~q\ $end
+$var wire 1 %# \instancia_po|saida_exibicao~36_combout\ $end
+$var wire 1 &# \instancia_po|saida_exibicao~38_combout\ $end
+$var wire 1 '# \SW[13]~input_o\ $end
+$var wire 1 (# \instancia_po|registradores_banco[7][13]~feeder_combout\ $end
+$var wire 1 )# \instancia_po|registradores_banco[7][13]~q\ $end
+$var wire 1 *# \instancia_po|registradores_banco[6][13]~feeder_combout\ $end
+$var wire 1 +# \instancia_po|registradores_banco[6][13]~q\ $end
+$var wire 1 ,# \instancia_po|registradores_banco[4][13]~feeder_combout\ $end
+$var wire 1 -# \instancia_po|registradores_banco[4][13]~q\ $end
+$var wire 1 .# \instancia_po|registradores_banco[5][13]~feeder_combout\ $end
+$var wire 1 /# \instancia_po|registradores_banco[5][13]~q\ $end
+$var wire 1 0# \instancia_po|saida_exibicao~40_combout\ $end
+$var wire 1 1# \instancia_po|registradores_banco[2][13]~q\ $end
+$var wire 1 2# \instancia_po|registradores_banco[0][13]~feeder_combout\ $end
+$var wire 1 3# \instancia_po|registradores_banco[0][13]~q\ $end
+$var wire 1 4# \instancia_po|registradores_banco[1][13]~q\ $end
+$var wire 1 5# \instancia_po|registradores_banco[3][13]~q\ $end
+$var wire 1 6# \instancia_po|saida_exibicao~39_combout\ $end
+$var wire 1 7# \instancia_po|saida_exibicao~41_combout\ $end
+$var wire 1 8# \SW[14]~input_o\ $end
+$var wire 1 9# \instancia_po|registradores_banco[5][14]~feeder_combout\ $end
+$var wire 1 :# \instancia_po|registradores_banco[5][14]~q\ $end
+$var wire 1 ;# \instancia_po|registradores_banco[7][14]~q\ $end
+$var wire 1 <# \instancia_po|registradores_banco[4][14]~q\ $end
+$var wire 1 =# \instancia_po|registradores_banco[6][14]~q\ $end
+$var wire 1 ># \instancia_po|saida_exibicao~43_combout\ $end
+$var wire 1 ?# \instancia_po|registradores_banco[3][14]~q\ $end
+$var wire 1 @# \instancia_po|registradores_banco[0][14]~feeder_combout\ $end
+$var wire 1 A# \instancia_po|registradores_banco[0][14]~q\ $end
+$var wire 1 B# \instancia_po|registradores_banco[1][14]~q\ $end
+$var wire 1 C# \instancia_po|registradores_banco[2][14]~feeder_combout\ $end
+$var wire 1 D# \instancia_po|registradores_banco[2][14]~q\ $end
+$var wire 1 E# \instancia_po|saida_exibicao~42_combout\ $end
+$var wire 1 F# \instancia_po|saida_exibicao~44_combout\ $end
+$var wire 1 G# \SW[15]~input_o\ $end
+$var wire 1 H# \instancia_po|registradores_banco[1][15]~q\ $end
+$var wire 1 I# \instancia_po|registradores_banco[0][15]~feeder_combout\ $end
+$var wire 1 J# \instancia_po|registradores_banco[0][15]~q\ $end
+$var wire 1 K# \instancia_po|registradores_banco[3][15]~q\ $end
+$var wire 1 L# \instancia_po|registradores_banco[2][15]~feeder_combout\ $end
+$var wire 1 M# \instancia_po|registradores_banco[2][15]~q\ $end
+$var wire 1 N# \instancia_po|saida_exibicao~45_combout\ $end
+$var wire 1 O# \instancia_po|registradores_banco[7][15]~feeder_combout\ $end
+$var wire 1 P# \instancia_po|registradores_banco[7][15]~q\ $end
+$var wire 1 Q# \instancia_po|registradores_banco[6][15]~feeder_combout\ $end
+$var wire 1 R# \instancia_po|registradores_banco[6][15]~q\ $end
+$var wire 1 S# \instancia_po|registradores_banco[5][15]~feeder_combout\ $end
+$var wire 1 T# \instancia_po|registradores_banco[5][15]~q\ $end
+$var wire 1 U# \instancia_po|registradores_banco[4][15]~feeder_combout\ $end
+$var wire 1 V# \instancia_po|registradores_banco[4][15]~q\ $end
+$var wire 1 W# \instancia_po|saida_exibicao~46_combout\ $end
+$var wire 1 X# \instancia_po|saida_exibicao~47_combout\ $end
+$var wire 1 Y# \instancia_pc|estado_atual\ [1] $end
+$var wire 1 Z# \instancia_pc|estado_atual\ [0] $end
+$var wire 1 [# \instancia_po|saida_exibicao\ [15] $end
+$var wire 1 \# \instancia_po|saida_exibicao\ [14] $end
+$var wire 1 ]# \instancia_po|saida_exibicao\ [13] $end
+$var wire 1 ^# \instancia_po|saida_exibicao\ [12] $end
+$var wire 1 _# \instancia_po|saida_exibicao\ [11] $end
+$var wire 1 `# \instancia_po|saida_exibicao\ [10] $end
+$var wire 1 a# \instancia_po|saida_exibicao\ [9] $end
+$var wire 1 b# \instancia_po|saida_exibicao\ [8] $end
+$var wire 1 c# \instancia_po|saida_exibicao\ [7] $end
+$var wire 1 d# \instancia_po|saida_exibicao\ [6] $end
+$var wire 1 e# \instancia_po|saida_exibicao\ [5] $end
+$var wire 1 f# \instancia_po|saida_exibicao\ [4] $end
+$var wire 1 g# \instancia_po|saida_exibicao\ [3] $end
+$var wire 1 h# \instancia_po|saida_exibicao\ [2] $end
+$var wire 1 i# \instancia_po|saida_exibicao\ [1] $end
+$var wire 1 j# \instancia_po|saida_exibicao\ [0] $end
+$var wire 1 k# \instancia_po|ALT_INV_saida_exibicao~9_combout\ $end
+$var wire 1 l# \instancia_po|ALT_INV_registradores_banco[0][3]~q\ $end
+$var wire 1 m# \instancia_po|ALT_INV_registradores_banco[1][3]~q\ $end
+$var wire 1 n# \instancia_po|ALT_INV_registradores_banco[2][3]~q\ $end
+$var wire 1 o# \instancia_po|ALT_INV_registradores_banco[3][3]~q\ $end
+$var wire 1 p# \instancia_po|ALT_INV_saida_exibicao~7_combout\ $end
+$var wire 1 q# \instancia_po|ALT_INV_registradores_banco[7][2]~q\ $end
+$var wire 1 r# \instancia_po|ALT_INV_registradores_banco[6][2]~q\ $end
+$var wire 1 s# \instancia_po|ALT_INV_registradores_banco[4][2]~q\ $end
+$var wire 1 t# \instancia_po|ALT_INV_registradores_banco[5][2]~q\ $end
+$var wire 1 u# \instancia_po|ALT_INV_saida_exibicao~6_combout\ $end
+$var wire 1 v# \instancia_po|ALT_INV_registradores_banco[0][2]~q\ $end
+$var wire 1 w# \instancia_po|ALT_INV_registradores_banco[1][2]~q\ $end
+$var wire 1 x# \instancia_po|ALT_INV_registradores_banco[2][2]~q\ $end
+$var wire 1 y# \instancia_po|ALT_INV_registradores_banco[3][2]~q\ $end
+$var wire 1 z# \instancia_po|ALT_INV_saida_exibicao~4_combout\ $end
+$var wire 1 {# \instancia_po|ALT_INV_registradores_banco[7][1]~q\ $end
+$var wire 1 |# \instancia_po|ALT_INV_registradores_banco[6][1]~q\ $end
+$var wire 1 }# \instancia_po|ALT_INV_registradores_banco[4][1]~q\ $end
+$var wire 1 ~# \instancia_po|ALT_INV_registradores_banco[5][1]~q\ $end
+$var wire 1 !$ \instancia_po|ALT_INV_saida_exibicao~3_combout\ $end
+$var wire 1 "$ \instancia_po|ALT_INV_registradores_banco[0][1]~q\ $end
+$var wire 1 #$ \instancia_po|ALT_INV_registradores_banco[1][1]~q\ $end
+$var wire 1 $$ \instancia_po|ALT_INV_registradores_banco[2][1]~q\ $end
+$var wire 1 %$ \instancia_po|ALT_INV_registradores_banco[3][1]~q\ $end
+$var wire 1 &$ \instancia_pc|ALT_INV_estado_atual\ [1] $end
+$var wire 1 '$ \instancia_pc|ALT_INV_estado_atual\ [0] $end
+$var wire 1 ($ \instancia_po|ALT_INV_saida_exibicao~1_combout\ $end
+$var wire 1 )$ \instancia_po|ALT_INV_registradores_banco[7][0]~q\ $end
+$var wire 1 *$ \instancia_po|ALT_INV_registradores_banco[6][0]~q\ $end
+$var wire 1 +$ \instancia_po|ALT_INV_registradores_banco[4][0]~q\ $end
+$var wire 1 ,$ \instancia_po|ALT_INV_registradores_banco[5][0]~q\ $end
+$var wire 1 -$ \instancia_po|ALT_INV_saida_exibicao~0_combout\ $end
+$var wire 1 .$ \instancia_po|ALT_INV_registradores_banco[0][0]~q\ $end
+$var wire 1 /$ \instancia_po|ALT_INV_registradores_banco[1][0]~q\ $end
+$var wire 1 0$ \instancia_po|ALT_INV_registradores_banco[2][0]~q\ $end
+$var wire 1 1$ \instancia_po|ALT_INV_registradores_banco[3][0]~q\ $end
+$var wire 1 2$ \instancia_po|ALT_INV_saida_exibicao~40_combout\ $end
+$var wire 1 3$ \instancia_po|ALT_INV_registradores_banco[7][13]~q\ $end
+$var wire 1 4$ \instancia_po|ALT_INV_registradores_banco[6][13]~q\ $end
+$var wire 1 5$ \instancia_po|ALT_INV_registradores_banco[4][13]~q\ $end
+$var wire 1 6$ \instancia_po|ALT_INV_registradores_banco[5][13]~q\ $end
+$var wire 1 7$ \instancia_po|ALT_INV_saida_exibicao~39_combout\ $end
+$var wire 1 8$ \instancia_po|ALT_INV_registradores_banco[0][13]~q\ $end
+$var wire 1 9$ \instancia_po|ALT_INV_registradores_banco[1][13]~q\ $end
+$var wire 1 :$ \instancia_po|ALT_INV_registradores_banco[2][13]~q\ $end
+$var wire 1 ;$ \instancia_po|ALT_INV_registradores_banco[3][13]~q\ $end
+$var wire 1 <$ \instancia_po|ALT_INV_saida_exibicao~37_combout\ $end
+$var wire 1 =$ \instancia_po|ALT_INV_registradores_banco[7][12]~q\ $end
+$var wire 1 >$ \instancia_po|ALT_INV_registradores_banco[6][12]~q\ $end
+$var wire 1 ?$ \instancia_po|ALT_INV_registradores_banco[4][12]~q\ $end
+$var wire 1 @$ \instancia_po|ALT_INV_registradores_banco[5][12]~q\ $end
+$var wire 1 A$ \instancia_po|ALT_INV_saida_exibicao~36_combout\ $end
+$var wire 1 B$ \instancia_po|ALT_INV_registradores_banco[0][12]~q\ $end
+$var wire 1 C$ \instancia_po|ALT_INV_registradores_banco[1][12]~q\ $end
+$var wire 1 D$ \instancia_po|ALT_INV_registradores_banco[2][12]~q\ $end
+$var wire 1 E$ \instancia_po|ALT_INV_registradores_banco[3][12]~q\ $end
+$var wire 1 F$ \instancia_po|ALT_INV_saida_exibicao~34_combout\ $end
+$var wire 1 G$ \instancia_po|ALT_INV_registradores_banco[7][11]~q\ $end
+$var wire 1 H$ \instancia_po|ALT_INV_registradores_banco[6][11]~q\ $end
+$var wire 1 I$ \instancia_po|ALT_INV_registradores_banco[4][11]~q\ $end
+$var wire 1 J$ \instancia_po|ALT_INV_registradores_banco[5][11]~q\ $end
+$var wire 1 K$ \instancia_po|ALT_INV_saida_exibicao~33_combout\ $end
+$var wire 1 L$ \instancia_po|ALT_INV_registradores_banco[0][11]~q\ $end
+$var wire 1 M$ \instancia_po|ALT_INV_registradores_banco[1][11]~q\ $end
+$var wire 1 N$ \instancia_po|ALT_INV_registradores_banco[2][11]~q\ $end
+$var wire 1 O$ \instancia_po|ALT_INV_registradores_banco[3][11]~q\ $end
+$var wire 1 P$ \instancia_po|ALT_INV_saida_exibicao~31_combout\ $end
+$var wire 1 Q$ \instancia_po|ALT_INV_registradores_banco[7][10]~q\ $end
+$var wire 1 R$ \instancia_po|ALT_INV_registradores_banco[6][10]~q\ $end
+$var wire 1 S$ \instancia_po|ALT_INV_registradores_banco[4][10]~q\ $end
+$var wire 1 T$ \instancia_po|ALT_INV_registradores_banco[5][10]~q\ $end
+$var wire 1 U$ \instancia_po|ALT_INV_saida_exibicao~30_combout\ $end
+$var wire 1 V$ \instancia_po|ALT_INV_registradores_banco[0][10]~q\ $end
+$var wire 1 W$ \instancia_po|ALT_INV_registradores_banco[1][10]~q\ $end
+$var wire 1 X$ \instancia_po|ALT_INV_registradores_banco[2][10]~q\ $end
+$var wire 1 Y$ \instancia_po|ALT_INV_registradores_banco[3][10]~q\ $end
+$var wire 1 Z$ \instancia_po|ALT_INV_saida_exibicao~28_combout\ $end
+$var wire 1 [$ \instancia_po|ALT_INV_registradores_banco[7][9]~q\ $end
+$var wire 1 \$ \instancia_po|ALT_INV_registradores_banco[6][9]~q\ $end
+$var wire 1 ]$ \instancia_po|ALT_INV_registradores_banco[4][9]~q\ $end
+$var wire 1 ^$ \instancia_po|ALT_INV_registradores_banco[5][9]~q\ $end
+$var wire 1 _$ \instancia_po|ALT_INV_saida_exibicao~27_combout\ $end
+$var wire 1 `$ \instancia_po|ALT_INV_registradores_banco[0][9]~q\ $end
+$var wire 1 a$ \instancia_po|ALT_INV_registradores_banco[1][9]~q\ $end
+$var wire 1 b$ \instancia_po|ALT_INV_registradores_banco[2][9]~q\ $end
+$var wire 1 c$ \instancia_po|ALT_INV_registradores_banco[3][9]~q\ $end
+$var wire 1 d$ \instancia_po|ALT_INV_saida_exibicao~25_combout\ $end
+$var wire 1 e$ \instancia_po|ALT_INV_registradores_banco[7][8]~q\ $end
+$var wire 1 f$ \instancia_po|ALT_INV_registradores_banco[6][8]~q\ $end
+$var wire 1 g$ \instancia_po|ALT_INV_registradores_banco[4][8]~q\ $end
+$var wire 1 h$ \instancia_po|ALT_INV_registradores_banco[5][8]~q\ $end
+$var wire 1 i$ \instancia_po|ALT_INV_saida_exibicao~24_combout\ $end
+$var wire 1 j$ \instancia_po|ALT_INV_registradores_banco[0][8]~q\ $end
+$var wire 1 k$ \instancia_po|ALT_INV_registradores_banco[1][8]~q\ $end
+$var wire 1 l$ \instancia_po|ALT_INV_registradores_banco[2][8]~q\ $end
+$var wire 1 m$ \instancia_po|ALT_INV_registradores_banco[3][8]~q\ $end
+$var wire 1 n$ \instancia_po|ALT_INV_saida_exibicao~22_combout\ $end
+$var wire 1 o$ \instancia_po|ALT_INV_registradores_banco[7][7]~q\ $end
+$var wire 1 p$ \instancia_po|ALT_INV_registradores_banco[6][7]~q\ $end
+$var wire 1 q$ \instancia_po|ALT_INV_registradores_banco[4][7]~q\ $end
+$var wire 1 r$ \instancia_po|ALT_INV_registradores_banco[5][7]~q\ $end
+$var wire 1 s$ \instancia_po|ALT_INV_saida_exibicao~21_combout\ $end
+$var wire 1 t$ \instancia_po|ALT_INV_registradores_banco[0][7]~q\ $end
+$var wire 1 u$ \instancia_po|ALT_INV_registradores_banco[1][7]~q\ $end
+$var wire 1 v$ \instancia_po|ALT_INV_registradores_banco[2][7]~q\ $end
+$var wire 1 w$ \instancia_po|ALT_INV_registradores_banco[3][7]~q\ $end
+$var wire 1 x$ \instancia_po|ALT_INV_saida_exibicao~19_combout\ $end
+$var wire 1 y$ \instancia_po|ALT_INV_registradores_banco[7][6]~q\ $end
+$var wire 1 z$ \instancia_po|ALT_INV_registradores_banco[6][6]~q\ $end
+$var wire 1 {$ \instancia_po|ALT_INV_registradores_banco[4][6]~q\ $end
+$var wire 1 |$ \instancia_po|ALT_INV_registradores_banco[5][6]~q\ $end
+$var wire 1 }$ \instancia_po|ALT_INV_saida_exibicao~18_combout\ $end
+$var wire 1 ~$ \instancia_po|ALT_INV_registradores_banco[0][6]~q\ $end
+$var wire 1 !% \instancia_po|ALT_INV_registradores_banco[1][6]~q\ $end
+$var wire 1 "% \instancia_po|ALT_INV_registradores_banco[2][6]~q\ $end
+$var wire 1 #% \instancia_po|ALT_INV_registradores_banco[3][6]~q\ $end
+$var wire 1 $% \instancia_po|ALT_INV_saida_exibicao~16_combout\ $end
+$var wire 1 %% \instancia_po|ALT_INV_registradores_banco[7][5]~q\ $end
+$var wire 1 &% \instancia_po|ALT_INV_registradores_banco[6][5]~q\ $end
+$var wire 1 '% \instancia_po|ALT_INV_registradores_banco[4][5]~q\ $end
+$var wire 1 (% \instancia_po|ALT_INV_registradores_banco[5][5]~q\ $end
+$var wire 1 )% \instancia_po|ALT_INV_saida_exibicao~15_combout\ $end
+$var wire 1 *% \instancia_po|ALT_INV_registradores_banco[0][5]~q\ $end
+$var wire 1 +% \instancia_po|ALT_INV_registradores_banco[1][5]~q\ $end
+$var wire 1 ,% \instancia_po|ALT_INV_registradores_banco[2][5]~q\ $end
+$var wire 1 -% \instancia_po|ALT_INV_registradores_banco[3][5]~q\ $end
+$var wire 1 .% \instancia_po|ALT_INV_saida_exibicao~13_combout\ $end
+$var wire 1 /% \instancia_po|ALT_INV_registradores_banco[7][4]~q\ $end
+$var wire 1 0% \instancia_po|ALT_INV_registradores_banco[6][4]~q\ $end
+$var wire 1 1% \instancia_po|ALT_INV_registradores_banco[4][4]~q\ $end
+$var wire 1 2% \instancia_po|ALT_INV_registradores_banco[5][4]~q\ $end
+$var wire 1 3% \instancia_po|ALT_INV_saida_exibicao~12_combout\ $end
+$var wire 1 4% \instancia_po|ALT_INV_registradores_banco[0][4]~q\ $end
+$var wire 1 5% \instancia_po|ALT_INV_registradores_banco[1][4]~q\ $end
+$var wire 1 6% \instancia_po|ALT_INV_registradores_banco[2][4]~q\ $end
+$var wire 1 7% \instancia_po|ALT_INV_registradores_banco[3][4]~q\ $end
+$var wire 1 8% \instancia_po|ALT_INV_saida_exibicao~10_combout\ $end
+$var wire 1 9% \instancia_po|ALT_INV_registradores_banco[7][3]~q\ $end
+$var wire 1 :% \instancia_po|ALT_INV_registradores_banco[6][3]~q\ $end
+$var wire 1 ;% \instancia_po|ALT_INV_registradores_banco[4][3]~q\ $end
+$var wire 1 <% \instancia_po|ALT_INV_registradores_banco[5][3]~q\ $end
+$var wire 1 =% \ALT_INV_SW[15]~input_o\ $end
+$var wire 1 >% \ALT_INV_SW[14]~input_o\ $end
+$var wire 1 ?% \ALT_INV_SW[13]~input_o\ $end
+$var wire 1 @% \ALT_INV_SW[12]~input_o\ $end
+$var wire 1 A% \ALT_INV_SW[11]~input_o\ $end
+$var wire 1 B% \ALT_INV_SW[10]~input_o\ $end
+$var wire 1 C% \ALT_INV_SW[9]~input_o\ $end
+$var wire 1 D% \ALT_INV_SW[8]~input_o\ $end
+$var wire 1 E% \ALT_INV_SW[7]~input_o\ $end
+$var wire 1 F% \ALT_INV_SW[6]~input_o\ $end
+$var wire 1 G% \ALT_INV_SW[4]~input_o\ $end
+$var wire 1 H% \ALT_INV_SW[3]~input_o\ $end
+$var wire 1 I% \ALT_INV_SW[1]~input_o\ $end
+$var wire 1 J% \ALT_INV_SW[17]~input_o\ $end
+$var wire 1 K% \ALT_INV_SW[16]~input_o\ $end
+$var wire 1 L% \ALT_INV_SW[0]~input_o\ $end
+$var wire 1 M% \ALT_INV_KEY[2]~input_o\ $end
+$var wire 1 N% \ALT_INV_KEY[1]~input_o\ $end
+$var wire 1 O% \ALT_INV_KEY[3]~input_o\ $end
+$var wire 1 P% \instancia_po|ALT_INV_saida_exibicao~46_combout\ $end
+$var wire 1 Q% \instancia_po|ALT_INV_registradores_banco[7][15]~q\ $end
+$var wire 1 R% \instancia_po|ALT_INV_registradores_banco[6][15]~q\ $end
+$var wire 1 S% \instancia_po|ALT_INV_registradores_banco[4][15]~q\ $end
+$var wire 1 T% \instancia_po|ALT_INV_registradores_banco[5][15]~q\ $end
+$var wire 1 U% \instancia_po|ALT_INV_saida_exibicao~45_combout\ $end
+$var wire 1 V% \instancia_po|ALT_INV_registradores_banco[0][15]~q\ $end
+$var wire 1 W% \instancia_po|ALT_INV_registradores_banco[1][15]~q\ $end
+$var wire 1 X% \instancia_po|ALT_INV_registradores_banco[2][15]~q\ $end
+$var wire 1 Y% \instancia_po|ALT_INV_registradores_banco[3][15]~q\ $end
+$var wire 1 Z% \instancia_po|ALT_INV_saida_exibicao~43_combout\ $end
+$var wire 1 [% \instancia_po|ALT_INV_registradores_banco[7][14]~q\ $end
+$var wire 1 \% \instancia_po|ALT_INV_registradores_banco[6][14]~q\ $end
+$var wire 1 ]% \instancia_po|ALT_INV_registradores_banco[4][14]~q\ $end
+$var wire 1 ^% \instancia_po|ALT_INV_registradores_banco[5][14]~q\ $end
+$var wire 1 _% \instancia_po|ALT_INV_saida_exibicao~42_combout\ $end
+$var wire 1 `% \instancia_po|ALT_INV_registradores_banco[0][14]~q\ $end
+$var wire 1 a% \instancia_po|ALT_INV_registradores_banco[1][14]~q\ $end
+$var wire 1 b% \instancia_po|ALT_INV_registradores_banco[2][14]~q\ $end
+$var wire 1 c% \instancia_po|ALT_INV_registradores_banco[3][14]~q\ $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0H
+1I
+xJ
+1K
+1L
+1M
+1N
+1O
+1P
+0Q
+xx
+0y
+0z
+1{
+1|
+1}
+0~
+1!!
+1"!
+0#!
+0$!
+1%!
+1&!
+0'!
+0(!
+0)!
+0*!
+0+!
+0,!
+0-!
+0.!
+0/!
+00!
+01!
+02!
+03!
+04!
+05!
+06!
+07!
+08!
+09!
+0:!
+1;!
+0<!
+0=!
+0>!
+0?!
+0@!
+0A!
+0B!
+0C!
+0D!
+0E!
+0F!
+0G!
+0H!
+0I!
+0J!
+0K!
+0L!
+0M!
+0N!
+0O!
+0P!
+0Q!
+0R!
+0S!
+0T!
+0U!
+0V!
+0W!
+0X!
+0Y!
+0Z!
+0[!
+0\!
+0]!
+0^!
+0_!
+0`!
+0a!
+0b!
+0c!
+0d!
+0e!
+0f!
+0g!
+0h!
+0i!
+0j!
+0k!
+0l!
+0m!
+0n!
+0o!
+0p!
+0q!
+0r!
+0s!
+0t!
+0u!
+0v!
+0w!
+0x!
+0y!
+0z!
+0{!
+0|!
+0}!
+0~!
+0!"
+0""
+0#"
+0$"
+0%"
+0&"
+0'"
+0("
+0)"
+0*"
+0+"
+0,"
+0-"
+0."
+0/"
+00"
+01"
+02"
+03"
+04"
+05"
+06"
+07"
+08"
+09"
+0:"
+0;"
+0<"
+0="
+0>"
+0?"
+0@"
+0A"
+0B"
+0C"
+0D"
+0E"
+0F"
+0G"
+0H"
+0I"
+0J"
+0K"
+0L"
+0M"
+0N"
+0O"
+0P"
+0Q"
+0R"
+0S"
+0T"
+0U"
+0V"
+0W"
+0X"
+0Y"
+0Z"
+0["
+0\"
+0]"
+0^"
+0_"
+0`"
+0a"
+0b"
+0c"
+0d"
+0e"
+0f"
+0g"
+0h"
+0i"
+0j"
+0k"
+0l"
+0m"
+0n"
+0o"
+0p"
+0q"
+0r"
+0s"
+0t"
+0u"
+0v"
+0w"
+0x"
+0y"
+0z"
+0{"
+0|"
+0}"
+0~"
+0!#
+0"#
+0##
+0$#
+0%#
+0&#
+0'#
+0(#
+0)#
+0*#
+0+#
+0,#
+0-#
+0.#
+0/#
+00#
+01#
+02#
+03#
+04#
+05#
+06#
+07#
+08#
+09#
+0:#
+0;#
+0<#
+0=#
+0>#
+0?#
+0@#
+0A#
+0B#
+0C#
+0D#
+0E#
+0F#
+0G#
+0H#
+0I#
+0J#
+0K#
+0L#
+0M#
+0N#
+0O#
+0P#
+0Q#
+0R#
+0S#
+0T#
+0U#
+0V#
+0W#
+0X#
+1k#
+1l#
+1m#
+1n#
+1o#
+1p#
+1q#
+1r#
+1s#
+1t#
+1u#
+1v#
+1w#
+1x#
+1y#
+1z#
+1{#
+1|#
+1}#
+1~#
+1!$
+1"$
+1#$
+1$$
+1%$
+1($
+1)$
+1*$
+1+$
+1,$
+1-$
+1.$
+1/$
+10$
+11$
+12$
+13$
+14$
+15$
+16$
+17$
+18$
+19$
+1:$
+1;$
+1<$
+1=$
+1>$
+1?$
+1@$
+1A$
+1B$
+1C$
+1D$
+1E$
+1F$
+1G$
+1H$
+1I$
+1J$
+1K$
+1L$
+1M$
+1N$
+1O$
+1P$
+1Q$
+1R$
+1S$
+1T$
+1U$
+1V$
+1W$
+1X$
+1Y$
+1Z$
+1[$
+1\$
+1]$
+1^$
+1_$
+1`$
+1a$
+1b$
+1c$
+1d$
+1e$
+1f$
+1g$
+1h$
+1i$
+1j$
+1k$
+1l$
+1m$
+1n$
+1o$
+1p$
+1q$
+1r$
+1s$
+1t$
+1u$
+1v$
+1w$
+1x$
+1y$
+1z$
+1{$
+1|$
+1}$
+1~$
+1!%
+1"%
+1#%
+1$%
+1%%
+1&%
+1'%
+1(%
+1)%
+1*%
+1+%
+1,%
+1-%
+1.%
+1/%
+10%
+11%
+12%
+13%
+14%
+15%
+16%
+17%
+18%
+19%
+1:%
+1;%
+1<%
+1=%
+1>%
+1?%
+1@%
+1A%
+1B%
+1C%
+1D%
+1E%
+1F%
+1G%
+1H%
+1I%
+1J%
+0K%
+1L%
+0M%
+0N%
+0O%
+1P%
+1Q%
+1R%
+1S%
+1T%
+1U%
+1V%
+1W%
+1X%
+1Y%
+1Z%
+1[%
+1\%
+1]%
+1^%
+1_%
+1`%
+1a%
+1b%
+1c%
+1"
+1#
+1$
+1%
+06
+17
+08
+09
+0:
+0;
+0<
+0=
+0>
+0?
+0@
+0A
+0B
+0C
+0D
+0E
+0F
+0G
+0&
+0'
+0(
+0)
+0*
+0+
+0,
+0-
+0.
+0/
+00
+01
+02
+03
+04
+05
+0R
+1S
+0T
+0U
+0V
+0W
+0X
+0Y
+0Z
+0[
+0\
+0]
+0^
+0_
+0`
+0a
+0b
+0c
+1d
+1e
+1f
+1g
+0h
+0i
+0j
+0k
+0l
+0m
+0n
+0o
+0p
+0q
+0r
+0s
+0t
+0u
+0v
+0w
+0Y#
+0Z#
+0[#
+0\#
+0]#
+0^#
+0_#
+0`#
+0a#
+0b#
+0c#
+0d#
+0e#
+0f#
+0g#
+0h#
+0i#
+0j#
+1&$
+1'$
+$end
+#10000
+1!
+1Q
+1y
+1z
+1Z#
+0'$
+0;!
+#20000
+0!
+0Q
+0y
+0z
+#30000
+1!
+1Q
+1y
+1z
+#40000
+0!
+0Q
+0y
+0z
+#50000
+1!
+1Q
+1y
+1z
+#60000
+0!
+0Q
+0y
+0z
+#70000
+1!
+1Q
+1y
+1z
+#80000
+0!
+1G
+0Q
+1c
+1~
+0y
+0z
+0L%
+1+!
+#90000
+1!
+1Q
+1y
+1z
+#100000
+0!
+0Q
+0y
+0z
+#110000
+1!
+07
+1Q
+0S
+0%!
+1y
+1z
+1K%
+0&!
+#120000
+0!
+16
+0Q
+1R
+1#!
+0y
+0z
+0J%
+#130000
+1!
+1Q
+1y
+1z
+0Z#
+1'$
+1$!
+1;!
+#140000
+0!
+0Q
+0y
+0z
+#150000
+1!
+1Q
+1y
+1z
+1Y#
+0&$
+1'!
+#160000
+0!
+0Q
+0y
+0z
+#170000
+1!
+06
+1Q
+0R
+0#!
+1y
+1z
+1J%
+0$!
+1(!
+0.$
+10!
+0-$
+1:!
+#180000
+0!
+17
+0Q
+1S
+1%!
+0y
+0z
+0K%
+#190000
+1!
+1Q
+1y
+1z
+0Y#
+1&$
+1&!
+0'!
+#200000
+0!
+0G
+0Q
+0c
+0~
+0y
+0z
+1L%
+0+!
+#210000
+1!
+1Q
+1y
+1z
+1Z#
+0'$
+0;!
+#220000
+0!
+0Q
+0y
+0z
+#230000
+1!
+1Q
+1y
+1z
+1j#
+1w
+15
+#240000
+0!
+0Q
+0y
+0z
+#250000
+1!
+1Q
+1y
+1z
+#260000
+0!
+0Q
+0y
+0z
+#270000
+1!
+1Q
+1y
+1z
+#280000
+0!
+0Q
+0y
+0z
+#290000
+1!
+1Q
+1y
+1z
+#300000
+0!
+07
+0Q
+0S
+0%!
+0y
+0z
+1K%
+0&!
+#310000
+1!
+1Q
+1y
+1z
+0Z#
+1'$
+1;!
+#320000
+0!
+0Q
+0y
+0z
+#330000
+1!
+1Q
+1y
+1z
+0j#
+0w
+05
+#340000
+0!
+0Q
+0y
+0z
+#350000
+1!
+1Q
+1y
+1z
+#360000
+0!
+0Q
+0y
+0z
+#370000
+1!
+1Q
+1y
+1z
+#380000
+0!
+17
+0$
+0Q
+1S
+0f
+0|
+1%!
+0y
+0z
+0K%
+1N%
+00!
+1&!
+1-$
+0:!
+#390000
+1!
+1Q
+1y
+1z
+1Z#
+0'$
+0;!
+#400000
+0!
+0Q
+0y
+0z
+#410000
+1!
+1Q
+1y
+1z
+#420000
+0!
+0Q
+0y
+0z
+#430000
+1!
+1Q
+1y
+1z
+#440000
+0!
+0Q
+0y
+0z
+#450000
+1!
+1Q
+1y
+1z
+#460000
+0!
+0Q
+0y
+0z
+#470000
+1!
+1F
+1Q
+1b
+1<!
+1y
+1z
+0I%
+1E!
+#480000
+0!
+0Q
+0y
+0z
+#490000
+1!
+1Q
+1y
+1z
+#500000
+0!
+07
+0Q
+0S
+0%!
+0y
+0z
+1K%
+0&!
+#510000
+1!
+16
+1Q
+1R
+1#!
+1y
+1z
+0J%
+0Z#
+1'$
+1$!
+1;!
+#520000
+0!
+0Q
+0y
+0z
+#530000
+1!
+1Q
+1y
+1z
+1Y#
+0&$
+1)!
+#540000
+0!
+0Q
+0y
+0z
+#550000
+1!
+1Q
+1y
+1z
+1>!
+0#$
+1A!
+0!$
+1H!
+#560000
+0!
+0Q
+0y
+0z
+#570000
+1!
+06
+1Q
+0R
+0#!
+1y
+1z
+1J%
+0$!
+#580000
+0!
+17
+0Q
+1S
+1%!
+0y
+0z
+0K%
+#590000
+1!
+1Q
+1y
+1z
+0Y#
+1&$
+1&!
+0)!
+#600000
+0!
+0Q
+0y
+0z
+#610000
+1!
+1Q
+1y
+1z
+1Z#
+0'$
+0;!
+#620000
+0!
+0Q
+0y
+0z
+#630000
+1!
+0F
+1Q
+0b
+0<!
+1y
+1z
+1I%
+0E!
+1i#
+1v
+14
+#640000
+0!
+0Q
+0y
+0z
+#650000
+1!
+1Q
+1y
+1z
+#660000
+0!
+0Q
+0y
+0z
+#670000
+1!
+1Q
+1y
+1z
+#680000
+0!
+1$
+0#
+0Q
+1f
+0e
+0}
+1|
+0y
+0z
+0N%
+1M%
+0A!
+1!$
+0H!
+#690000
+1!
+07
+1Q
+0S
+0%!
+1y
+1z
+1K%
+0&!
+0i#
+0v
+04
+#700000
+0!
+0Q
+0y
+0z
+#710000
+1!
+1Q
+1y
+1z
+0Z#
+1'$
+1;!
+#720000
+0!
+0Q
+0y
+0z
+#730000
+1!
+1Q
+1y
+1z
+#740000
+0!
+0Q
+0y
+0z
+#750000
+1!
+1Q
+1y
+1z
+#760000
+0!
+17
+0Q
+1S
+1%!
+0y
+0z
+0K%
+1&!
+#770000
+1!
+1Q
+1y
+1z
+1Z#
+0'$
+0;!
+#780000
+0!
+0Q
+0y
+0z
+#790000
+1!
+1Q
+1y
+1z
+#800000
+0!
+0Q
+0y
+0z
+#810000
+1!
+1Q
+1y
+1z
+#820000
+0!
+1F
+1G
+0Q
+1c
+1b
+1<!
+1~
+0y
+0z
+0L%
+0I%
+1E!
+1+!
+#830000
+1!
+1Q
+1y
+1z
+#840000
+0!
+0Q
+0y
+0z
+#850000
+1!
+07
+1Q
+0S
+0%!
+1y
+1z
+1K%
+0&!
+#860000
+0!
+16
+0Q
+1R
+1#!
+0y
+0z
+0J%
+#870000
+1!
+1Q
+1y
+1z
+0Z#
+1'$
+1$!
+1;!
+#880000
+0!
+0Q
+0y
+0z
+#890000
+1!
+1Q
+1y
+1z
+1Y#
+0&$
+1,!
+#900000
+0!
+0Q
+0y
+0z
+#910000
+1!
+1Q
+1y
+1z
+1-!
+1@!
+0$$
+00$
+10!
+1A!
+0!$
+0-$
+1:!
+1H!
+#920000
+0!
+06
+0Q
+0R
+0#!
+0y
+0z
+1J%
+0$!
+#930000
+1!
+1Q
+1y
+1z
+0Y#
+1&$
+0,!
+#940000
+0!
+17
+0Q
+1S
+1%!
+0y
+0z
+0K%
+1&!
+#950000
+1!
+1Q
+1y
+1z
+1Z#
+0'$
+0;!
+#960000
+0!
+0F
+0G
+0Q
+0c
+0b
+0<!
+0~
+0y
+0z
+1L%
+1I%
+0E!
+0+!
+#970000
+1!
+1Q
+1y
+1z
+1j#
+1i#
+1v
+1w
+15
+14
+#980000
+0!
+0Q
+0y
+0z
+#990000
+1!
+1Q
+1y
+1z
+#1000000

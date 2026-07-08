@@ -1,0 +1,75 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity pc is
+    port (
+        clk           : in  std_logic;
+        rst           : in  std_logic;
+        btn_ler       : in  std_logic; -- Botão de leitura pressionado
+        btn_escrever  : in  std_logic; -- Botão de escrita pressionado
+        w_en          : out std_logic; -- Controle de escrita para a PO
+        rd_en         : out std_logic  -- Controle de leitura para a PO
+    );
+end entity;
+
+architecture arq of pc is
+    -- Definição dos 3 estados usando vetor de 2 bits
+    constant st_idle    : std_logic_vector(1 downto 0) := "00";
+    constant st_leitura : std_logic_vector(1 downto 0) := "01";
+    constant st_escrita : std_logic_vector(1 downto 0) := "10";
+    
+    signal y : std_logic_vector(1 downto 0) := st_idle;
+begin
+
+    -- Lógica de Transição de Estados
+    process(clk, rst)
+    begin
+        if rst = '1' then
+            y <= st_idle;
+        elsif (clk'event and clk = '1') then
+            case y is
+                when st_idle =>
+                    if btn_escrever = '1' then
+                        y <= st_escrita;
+                    elsif btn_ler = '1' then
+                        y <= st_leitura;
+                    else
+                        y <= st_idle;
+                    end if;
+                    
+                when st_leitura =>
+                    if btn_ler = '1' then
+                        y <= st_leitura; -- Permanece enquanto o botão estiver pressionado
+                    else
+                        y <= st_idle;    -- Volta quando solta
+                    end if;
+                    
+                when st_escrita =>
+                    if btn_escrever = '1' then
+                        y <= st_escrita; -- Permanece enquanto o botão estiver pressionado
+                    else
+                        y <= st_idle;    -- Volta quando solta
+                    end if;
+                    
+                when others =>
+                    y <= st_idle;
+            end case;
+        end if;
+    end process;
+
+    -- Lógica de Atribuição dos Sinais de Controle (Combinacional baseado no estado atual)
+    process(y)
+    begin
+        if (y = st_escrita) then
+            w_en  <= '1';
+            rd_en <= '0';
+        elsif (y = st_leitura) then
+            w_en  <= '0';
+            rd_en <= '1';
+        else -- st_idle ou qualquer outro
+            w_en  <= '0';
+            rd_en <= '0';
+        end if;
+    end process;
+
+end arq;

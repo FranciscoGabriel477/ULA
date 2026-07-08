@@ -1,0 +1,1587 @@
+$comment
+	File created using the following command:
+		vcd file Divisor.msim.vcd -direction
+$end
+$date
+	Tue Jul  7 20:52:04 2026
+$end
+$version
+	ModelSim Version 2020.1
+$end
+$timescale
+	1ps
+$end
+
+$scope module divisor_vhd_vec_tst $end
+$var wire 1 ! CLOCK_50 $end
+$var wire 1 " KEY [3] $end
+$var wire 1 # KEY [2] $end
+$var wire 1 $ KEY [1] $end
+$var wire 1 % KEY [0] $end
+$var wire 1 & LEDG [7] $end
+$var wire 1 ' LEDG [6] $end
+$var wire 1 ( LEDG [5] $end
+$var wire 1 ) LEDG [4] $end
+$var wire 1 * LEDG [3] $end
+$var wire 1 + LEDG [2] $end
+$var wire 1 , LEDG [1] $end
+$var wire 1 - LEDG [0] $end
+$var wire 1 . LEDR [15] $end
+$var wire 1 / LEDR [14] $end
+$var wire 1 0 LEDR [13] $end
+$var wire 1 1 LEDR [12] $end
+$var wire 1 2 LEDR [11] $end
+$var wire 1 3 LEDR [10] $end
+$var wire 1 4 LEDR [9] $end
+$var wire 1 5 LEDR [8] $end
+$var wire 1 6 LEDR [7] $end
+$var wire 1 7 LEDR [6] $end
+$var wire 1 8 LEDR [5] $end
+$var wire 1 9 LEDR [4] $end
+$var wire 1 : LEDR [3] $end
+$var wire 1 ; LEDR [2] $end
+$var wire 1 < LEDR [1] $end
+$var wire 1 = LEDR [0] $end
+$var wire 1 > SW [15] $end
+$var wire 1 ? SW [14] $end
+$var wire 1 @ SW [13] $end
+$var wire 1 A SW [12] $end
+$var wire 1 B SW [11] $end
+$var wire 1 C SW [10] $end
+$var wire 1 D SW [9] $end
+$var wire 1 E SW [8] $end
+$var wire 1 F SW [7] $end
+$var wire 1 G SW [6] $end
+$var wire 1 H SW [5] $end
+$var wire 1 I SW [4] $end
+$var wire 1 J SW [3] $end
+$var wire 1 K SW [2] $end
+$var wire 1 L SW [1] $end
+$var wire 1 M SW [0] $end
+
+$scope module i1 $end
+$var wire 1 N gnd $end
+$var wire 1 O vcc $end
+$var wire 1 P unknown $end
+$var wire 1 Q devoe $end
+$var wire 1 R devclrn $end
+$var wire 1 S devpor $end
+$var wire 1 T ww_devoe $end
+$var wire 1 U ww_devclrn $end
+$var wire 1 V ww_devpor $end
+$var wire 1 W ww_CLOCK_50 $end
+$var wire 1 X ww_SW [15] $end
+$var wire 1 Y ww_SW [14] $end
+$var wire 1 Z ww_SW [13] $end
+$var wire 1 [ ww_SW [12] $end
+$var wire 1 \ ww_SW [11] $end
+$var wire 1 ] ww_SW [10] $end
+$var wire 1 ^ ww_SW [9] $end
+$var wire 1 _ ww_SW [8] $end
+$var wire 1 ` ww_SW [7] $end
+$var wire 1 a ww_SW [6] $end
+$var wire 1 b ww_SW [5] $end
+$var wire 1 c ww_SW [4] $end
+$var wire 1 d ww_SW [3] $end
+$var wire 1 e ww_SW [2] $end
+$var wire 1 f ww_SW [1] $end
+$var wire 1 g ww_SW [0] $end
+$var wire 1 h ww_KEY [3] $end
+$var wire 1 i ww_KEY [2] $end
+$var wire 1 j ww_KEY [1] $end
+$var wire 1 k ww_KEY [0] $end
+$var wire 1 l ww_LEDR [15] $end
+$var wire 1 m ww_LEDR [14] $end
+$var wire 1 n ww_LEDR [13] $end
+$var wire 1 o ww_LEDR [12] $end
+$var wire 1 p ww_LEDR [11] $end
+$var wire 1 q ww_LEDR [10] $end
+$var wire 1 r ww_LEDR [9] $end
+$var wire 1 s ww_LEDR [8] $end
+$var wire 1 t ww_LEDR [7] $end
+$var wire 1 u ww_LEDR [6] $end
+$var wire 1 v ww_LEDR [5] $end
+$var wire 1 w ww_LEDR [4] $end
+$var wire 1 x ww_LEDR [3] $end
+$var wire 1 y ww_LEDR [2] $end
+$var wire 1 z ww_LEDR [1] $end
+$var wire 1 { ww_LEDR [0] $end
+$var wire 1 | ww_LEDG [7] $end
+$var wire 1 } ww_LEDG [6] $end
+$var wire 1 ~ ww_LEDG [5] $end
+$var wire 1 !! ww_LEDG [4] $end
+$var wire 1 "! ww_LEDG [3] $end
+$var wire 1 #! ww_LEDG [2] $end
+$var wire 1 $! ww_LEDG [1] $end
+$var wire 1 %! ww_LEDG [0] $end
+$var wire 1 &! \LEDR[0]~output_o\ $end
+$var wire 1 '! \LEDR[1]~output_o\ $end
+$var wire 1 (! \LEDR[2]~output_o\ $end
+$var wire 1 )! \LEDR[3]~output_o\ $end
+$var wire 1 *! \LEDR[4]~output_o\ $end
+$var wire 1 +! \LEDR[5]~output_o\ $end
+$var wire 1 ,! \LEDR[6]~output_o\ $end
+$var wire 1 -! \LEDR[7]~output_o\ $end
+$var wire 1 .! \LEDR[8]~output_o\ $end
+$var wire 1 /! \LEDR[9]~output_o\ $end
+$var wire 1 0! \LEDR[10]~output_o\ $end
+$var wire 1 1! \LEDR[11]~output_o\ $end
+$var wire 1 2! \LEDR[12]~output_o\ $end
+$var wire 1 3! \LEDR[13]~output_o\ $end
+$var wire 1 4! \LEDR[14]~output_o\ $end
+$var wire 1 5! \LEDR[15]~output_o\ $end
+$var wire 1 6! \LEDG[0]~output_o\ $end
+$var wire 1 7! \LEDG[1]~output_o\ $end
+$var wire 1 8! \LEDG[2]~output_o\ $end
+$var wire 1 9! \LEDG[3]~output_o\ $end
+$var wire 1 :! \LEDG[4]~output_o\ $end
+$var wire 1 ;! \LEDG[5]~output_o\ $end
+$var wire 1 <! \LEDG[6]~output_o\ $end
+$var wire 1 =! \LEDG[7]~output_o\ $end
+$var wire 1 >! \CLOCK_50~input_o\ $end
+$var wire 1 ?! \instancia_po|Add1~1_sumout\ $end
+$var wire 1 @! \KEY[0]~input_o\ $end
+$var wire 1 A! \SW[15]~input_o\ $end
+$var wire 1 B! \KEY[3]~input_o\ $end
+$var wire 1 C! \KEY[2]~input_o\ $end
+$var wire 1 D! \instancia_po|LessThan0~0_combout\ $end
+$var wire 1 E! \instancia_po|LessThan0~1_combout\ $end
+$var wire 1 F! \SW[4]~input_o\ $end
+$var wire 1 G! \SW[7]~input_o\ $end
+$var wire 1 H! \SW[6]~input_o\ $end
+$var wire 1 I! \SW[5]~input_o\ $end
+$var wire 1 J! \instancia_po|LessThan0~2_combout\ $end
+$var wire 1 K! \SW[1]~input_o\ $end
+$var wire 1 L! \SW[0]~input_o\ $end
+$var wire 1 M! \instancia_po|LessThan0~3_combout\ $end
+$var wire 1 N! \SW[3]~input_o\ $end
+$var wire 1 O! \SW[2]~input_o\ $end
+$var wire 1 P! \instancia_po|LessThan0~4_combout\ $end
+$var wire 1 Q! \instancia_po|LessThan0~5_combout\ $end
+$var wire 1 R! \instancia_po|LessThan0~6_combout\ $end
+$var wire 1 S! \instancia_po|LessThan0~7_combout\ $end
+$var wire 1 T! \instancia_po|LessThan0~8_combout\ $end
+$var wire 1 U! \SW[14]~input_o\ $end
+$var wire 1 V! \SW[13]~input_o\ $end
+$var wire 1 W! \SW[12]~input_o\ $end
+$var wire 1 X! \instancia_po|LessThan0~9_combout\ $end
+$var wire 1 Y! \SW[11]~input_o\ $end
+$var wire 1 Z! \instancia_po|LessThan0~10_combout\ $end
+$var wire 1 [! \SW[9]~input_o\ $end
+$var wire 1 \! \SW[10]~input_o\ $end
+$var wire 1 ]! \instancia_po|LessThan0~11_combout\ $end
+$var wire 1 ^! \SW[8]~input_o\ $end
+$var wire 1 _! \instancia_po|LessThan0~12_combout\ $end
+$var wire 1 `! \instancia_po|LessThan0~13_combout\ $end
+$var wire 1 a! \instancia_po|LessThan0~14_combout\ $end
+$var wire 1 b! \instancia_po|LessThan0~15_combout\ $end
+$var wire 1 c! \instancia_po|LessThan0~16_combout\ $end
+$var wire 1 d! \instancia_po|LessThan0~17_combout\ $end
+$var wire 1 e! \instancia_po|LessThan0~18_combout\ $end
+$var wire 1 f! \KEY[1]~input_o\ $end
+$var wire 1 g! \instancia_pc|Selector3~0_combout\ $end
+$var wire 1 h! \instancia_pc|estado_atual.estado_ajustar~q\ $end
+$var wire 1 i! \instancia_po|proximo_A[0]~33_sumout\ $end
+$var wire 1 j! \instancia_po|Add2~9_sumout\ $end
+$var wire 1 k! \instancia_po|reg_A~2_combout\ $end
+$var wire 1 l! \instancia_po|reg_quociente[3]~0_combout\ $end
+$var wire 1 m! \instancia_po|proximo_A[0]~34\ $end
+$var wire 1 n! \instancia_po|proximo_A[0]~35\ $end
+$var wire 1 o! \instancia_po|proximo_A[1]~37_sumout\ $end
+$var wire 1 p! \instancia_po|Add2~10\ $end
+$var wire 1 q! \instancia_po|Add2~29_sumout\ $end
+$var wire 1 r! \instancia_po|reg_A~7_combout\ $end
+$var wire 1 s! \instancia_po|proximo_A[1]~38\ $end
+$var wire 1 t! \instancia_po|proximo_A[1]~39\ $end
+$var wire 1 u! \instancia_po|proximo_A[2]~41_sumout\ $end
+$var wire 1 v! \instancia_po|Add2~30\ $end
+$var wire 1 w! \instancia_po|Add2~25_sumout\ $end
+$var wire 1 x! \instancia_po|reg_A~6_combout\ $end
+$var wire 1 y! \instancia_po|proximo_A[2]~42\ $end
+$var wire 1 z! \instancia_po|proximo_A[2]~43\ $end
+$var wire 1 {! \instancia_po|proximo_A[3]~45_sumout\ $end
+$var wire 1 |! \instancia_po|Add2~26\ $end
+$var wire 1 }! \instancia_po|Add2~21_sumout\ $end
+$var wire 1 ~! \instancia_po|reg_A~5_combout\ $end
+$var wire 1 !" \instancia_po|proximo_A[3]~46\ $end
+$var wire 1 "" \instancia_po|proximo_A[3]~47\ $end
+$var wire 1 #" \instancia_po|proximo_A[4]~13_sumout\ $end
+$var wire 1 $" \instancia_po|Add2~22\ $end
+$var wire 1 %" \instancia_po|Add2~17_sumout\ $end
+$var wire 1 &" \instancia_po|reg_A~4_combout\ $end
+$var wire 1 '" \instancia_po|proximo_A[4]~14\ $end
+$var wire 1 (" \instancia_po|proximo_A[4]~15\ $end
+$var wire 1 )" \instancia_po|proximo_A[5]~17_sumout\ $end
+$var wire 1 *" \instancia_po|Add2~18\ $end
+$var wire 1 +" \instancia_po|Add2~13_sumout\ $end
+$var wire 1 ," \instancia_po|reg_A~3_combout\ $end
+$var wire 1 -" \instancia_po|proximo_A[5]~18\ $end
+$var wire 1 ." \instancia_po|proximo_A[5]~19\ $end
+$var wire 1 /" \instancia_po|proximo_A[6]~49_sumout\ $end
+$var wire 1 0" \instancia_po|Add2~14\ $end
+$var wire 1 1" \instancia_po|Add2~5_sumout\ $end
+$var wire 1 2" \instancia_po|reg_A~1_combout\ $end
+$var wire 1 3" \instancia_po|proximo_A[6]~50\ $end
+$var wire 1 4" \instancia_po|proximo_A[6]~51\ $end
+$var wire 1 5" \instancia_po|proximo_A[7]~53_sumout\ $end
+$var wire 1 6" \instancia_po|Add2~6\ $end
+$var wire 1 7" \instancia_po|Add2~65_sumout\ $end
+$var wire 1 8" \instancia_po|reg_A~16_combout\ $end
+$var wire 1 9" \instancia_po|proximo_A[7]~54\ $end
+$var wire 1 :" \instancia_po|proximo_A[7]~55\ $end
+$var wire 1 ;" \instancia_po|proximo_A[8]~57_sumout\ $end
+$var wire 1 <" \instancia_po|Add2~66\ $end
+$var wire 1 =" \instancia_po|Add2~61_sumout\ $end
+$var wire 1 >" \instancia_po|reg_A~15_combout\ $end
+$var wire 1 ?" \instancia_po|proximo_A[8]~58\ $end
+$var wire 1 @" \instancia_po|proximo_A[8]~59\ $end
+$var wire 1 A" \instancia_po|proximo_A[9]~61_sumout\ $end
+$var wire 1 B" \instancia_po|Add2~62\ $end
+$var wire 1 C" \instancia_po|Add2~57_sumout\ $end
+$var wire 1 D" \instancia_po|reg_A~14_combout\ $end
+$var wire 1 E" \instancia_po|proximo_A[9]~62\ $end
+$var wire 1 F" \instancia_po|proximo_A[9]~63\ $end
+$var wire 1 G" \instancia_po|proximo_A[10]~65_sumout\ $end
+$var wire 1 H" \instancia_po|Add2~58\ $end
+$var wire 1 I" \instancia_po|Add2~53_sumout\ $end
+$var wire 1 J" \instancia_po|reg_A~13_combout\ $end
+$var wire 1 K" \instancia_po|proximo_A[10]~66\ $end
+$var wire 1 L" \instancia_po|proximo_A[10]~67\ $end
+$var wire 1 M" \instancia_po|proximo_A[11]~21_sumout\ $end
+$var wire 1 N" \instancia_po|Add2~54\ $end
+$var wire 1 O" \instancia_po|Add2~49_sumout\ $end
+$var wire 1 P" \instancia_po|reg_A~12_combout\ $end
+$var wire 1 Q" \instancia_po|proximo_A[11]~22\ $end
+$var wire 1 R" \instancia_po|proximo_A[11]~23\ $end
+$var wire 1 S" \instancia_po|proximo_A[12]~25_sumout\ $end
+$var wire 1 T" \instancia_po|Add2~50\ $end
+$var wire 1 U" \instancia_po|Add2~1_sumout\ $end
+$var wire 1 V" \instancia_po|reg_A~0_combout\ $end
+$var wire 1 W" \instancia_po|proximo_A[12]~26\ $end
+$var wire 1 X" \instancia_po|proximo_A[12]~27\ $end
+$var wire 1 Y" \instancia_po|proximo_A[13]~29_sumout\ $end
+$var wire 1 Z" \instancia_po|Add2~2\ $end
+$var wire 1 [" \instancia_po|Add2~45_sumout\ $end
+$var wire 1 \" \instancia_po|reg_A~11_combout\ $end
+$var wire 1 ]" \instancia_po|proximo_A[13]~30\ $end
+$var wire 1 ^" \instancia_po|proximo_A[13]~31\ $end
+$var wire 1 _" \instancia_po|proximo_A[14]~1_sumout\ $end
+$var wire 1 `" \instancia_po|Add2~46\ $end
+$var wire 1 a" \instancia_po|Add2~41_sumout\ $end
+$var wire 1 b" \instancia_po|reg_A~10_combout\ $end
+$var wire 1 c" \instancia_po|proximo_A[14]~2\ $end
+$var wire 1 d" \instancia_po|proximo_A[14]~3\ $end
+$var wire 1 e" \instancia_po|proximo_A[15]~5_sumout\ $end
+$var wire 1 f" \instancia_po|Add2~42\ $end
+$var wire 1 g" \instancia_po|Add2~37_sumout\ $end
+$var wire 1 h" \instancia_po|reg_A~9_combout\ $end
+$var wire 1 i" \instancia_po|Add2~38\ $end
+$var wire 1 j" \instancia_po|Add2~33_sumout\ $end
+$var wire 1 k" \instancia_po|reg_A~8_combout\ $end
+$var wire 1 l" \instancia_po|proximo_A[15]~6\ $end
+$var wire 1 m" \instancia_po|proximo_A[15]~7\ $end
+$var wire 1 n" \instancia_po|proximo_A[16]~9_sumout\ $end
+$var wire 1 o" \instancia_po|resultado_igual_0~0_combout\ $end
+$var wire 1 p" \instancia_po|resultado_igual_0~1_combout\ $end
+$var wire 1 q" \instancia_po|resultado_igual_0~2_combout\ $end
+$var wire 1 r" \instancia_po|resultado_igual_0~3_combout\ $end
+$var wire 1 s" \instancia_po|resultado_igual_0~8_combout\ $end
+$var wire 1 t" \instancia_po|resultado_igual_0~9_combout\ $end
+$var wire 1 u" \instancia_po|resultado_igual_0~10_combout\ $end
+$var wire 1 v" \instancia_pc|Selector2~0_combout\ $end
+$var wire 1 w" \instancia_pc|estado_atual.estado_subtrair~q\ $end
+$var wire 1 x" \instancia_po|resultado_igual_0~4_combout\ $end
+$var wire 1 y" \instancia_po|resultado_igual_0~5_combout\ $end
+$var wire 1 z" \instancia_po|resultado_igual_0~6_combout\ $end
+$var wire 1 {" \instancia_po|resultado_igual_0~7_combout\ $end
+$var wire 1 |" \instancia_pc|Selector4~0_combout\ $end
+$var wire 1 }" \instancia_pc|estado_atual.estado_fim~q\ $end
+$var wire 1 ~" \instancia_po|Equal0~0_combout\ $end
+$var wire 1 !# \instancia_po|Equal0~1_combout\ $end
+$var wire 1 "# \instancia_po|Equal0~2_combout\ $end
+$var wire 1 ## \instancia_po|Equal0~3_combout\ $end
+$var wire 1 $# \instancia_pc|Selector0~0_combout\ $end
+$var wire 1 %# \instancia_pc|estado_atual.estado_ocioso~q\ $end
+$var wire 1 &# \instancia_pc|Selector1~0_combout\ $end
+$var wire 1 '# \instancia_pc|estado_atual.estado_carregar~q\ $end
+$var wire 1 (# \instancia_po|Add1~2\ $end
+$var wire 1 )# \instancia_po|Add1~5_sumout\ $end
+$var wire 1 *# \instancia_po|Add1~6\ $end
+$var wire 1 +# \instancia_po|Add1~9_sumout\ $end
+$var wire 1 ,# \instancia_po|Add1~10\ $end
+$var wire 1 -# \instancia_po|Add1~13_sumout\ $end
+$var wire 1 .# \instancia_po|Add1~14\ $end
+$var wire 1 /# \instancia_po|Add1~17_sumout\ $end
+$var wire 1 0# \instancia_po|Add1~18\ $end
+$var wire 1 1# \instancia_po|Add1~21_sumout\ $end
+$var wire 1 2# \instancia_po|Add1~22\ $end
+$var wire 1 3# \instancia_po|Add1~25_sumout\ $end
+$var wire 1 4# \instancia_po|Add1~26\ $end
+$var wire 1 5# \instancia_po|Add1~29_sumout\ $end
+$var wire 1 6# \instancia_po|Add1~30\ $end
+$var wire 1 7# \instancia_po|Add1~33_sumout\ $end
+$var wire 1 8# \instancia_po|Add1~34\ $end
+$var wire 1 9# \instancia_po|Add1~37_sumout\ $end
+$var wire 1 :# \instancia_po|Add1~38\ $end
+$var wire 1 ;# \instancia_po|Add1~41_sumout\ $end
+$var wire 1 <# \instancia_po|Add1~42\ $end
+$var wire 1 =# \instancia_po|Add1~45_sumout\ $end
+$var wire 1 ># \instancia_po|Add1~46\ $end
+$var wire 1 ?# \instancia_po|Add1~49_sumout\ $end
+$var wire 1 @# \instancia_po|Add1~50\ $end
+$var wire 1 A# \instancia_po|Add1~53_sumout\ $end
+$var wire 1 B# \instancia_po|Add1~54\ $end
+$var wire 1 C# \instancia_po|Add1~57_sumout\ $end
+$var wire 1 D# \instancia_po|Add1~58\ $end
+$var wire 1 E# \instancia_po|Add1~61_sumout\ $end
+$var wire 1 F# \instancia_po|LessThan0~19_combout\ $end
+$var wire 1 G# \instancia_po|reg_B\ [16] $end
+$var wire 1 H# \instancia_po|reg_B\ [15] $end
+$var wire 1 I# \instancia_po|reg_B\ [14] $end
+$var wire 1 J# \instancia_po|reg_B\ [13] $end
+$var wire 1 K# \instancia_po|reg_B\ [12] $end
+$var wire 1 L# \instancia_po|reg_B\ [11] $end
+$var wire 1 M# \instancia_po|reg_B\ [10] $end
+$var wire 1 N# \instancia_po|reg_B\ [9] $end
+$var wire 1 O# \instancia_po|reg_B\ [8] $end
+$var wire 1 P# \instancia_po|reg_B\ [7] $end
+$var wire 1 Q# \instancia_po|reg_B\ [6] $end
+$var wire 1 R# \instancia_po|reg_B\ [5] $end
+$var wire 1 S# \instancia_po|reg_B\ [4] $end
+$var wire 1 T# \instancia_po|reg_B\ [3] $end
+$var wire 1 U# \instancia_po|reg_B\ [2] $end
+$var wire 1 V# \instancia_po|reg_B\ [1] $end
+$var wire 1 W# \instancia_po|reg_B\ [0] $end
+$var wire 1 X# reg_entrada_B [15] $end
+$var wire 1 Y# reg_entrada_B [14] $end
+$var wire 1 Z# reg_entrada_B [13] $end
+$var wire 1 [# reg_entrada_B [12] $end
+$var wire 1 \# reg_entrada_B [11] $end
+$var wire 1 ]# reg_entrada_B [10] $end
+$var wire 1 ^# reg_entrada_B [9] $end
+$var wire 1 _# reg_entrada_B [8] $end
+$var wire 1 `# reg_entrada_B [7] $end
+$var wire 1 a# reg_entrada_B [6] $end
+$var wire 1 b# reg_entrada_B [5] $end
+$var wire 1 c# reg_entrada_B [4] $end
+$var wire 1 d# reg_entrada_B [3] $end
+$var wire 1 e# reg_entrada_B [2] $end
+$var wire 1 f# reg_entrada_B [1] $end
+$var wire 1 g# reg_entrada_B [0] $end
+$var wire 1 h# \instancia_po|reg_quociente\ [15] $end
+$var wire 1 i# \instancia_po|reg_quociente\ [14] $end
+$var wire 1 j# \instancia_po|reg_quociente\ [13] $end
+$var wire 1 k# \instancia_po|reg_quociente\ [12] $end
+$var wire 1 l# \instancia_po|reg_quociente\ [11] $end
+$var wire 1 m# \instancia_po|reg_quociente\ [10] $end
+$var wire 1 n# \instancia_po|reg_quociente\ [9] $end
+$var wire 1 o# \instancia_po|reg_quociente\ [8] $end
+$var wire 1 p# \instancia_po|reg_quociente\ [7] $end
+$var wire 1 q# \instancia_po|reg_quociente\ [6] $end
+$var wire 1 r# \instancia_po|reg_quociente\ [5] $end
+$var wire 1 s# \instancia_po|reg_quociente\ [4] $end
+$var wire 1 t# \instancia_po|reg_quociente\ [3] $end
+$var wire 1 u# \instancia_po|reg_quociente\ [2] $end
+$var wire 1 v# \instancia_po|reg_quociente\ [1] $end
+$var wire 1 w# \instancia_po|reg_quociente\ [0] $end
+$var wire 1 x# reg_entrada_A [15] $end
+$var wire 1 y# reg_entrada_A [14] $end
+$var wire 1 z# reg_entrada_A [13] $end
+$var wire 1 {# reg_entrada_A [12] $end
+$var wire 1 |# reg_entrada_A [11] $end
+$var wire 1 }# reg_entrada_A [10] $end
+$var wire 1 ~# reg_entrada_A [9] $end
+$var wire 1 !$ reg_entrada_A [8] $end
+$var wire 1 "$ reg_entrada_A [7] $end
+$var wire 1 #$ reg_entrada_A [6] $end
+$var wire 1 $$ reg_entrada_A [5] $end
+$var wire 1 %$ reg_entrada_A [4] $end
+$var wire 1 &$ reg_entrada_A [3] $end
+$var wire 1 '$ reg_entrada_A [2] $end
+$var wire 1 ($ reg_entrada_A [1] $end
+$var wire 1 )$ reg_entrada_A [0] $end
+$var wire 1 *$ \instancia_po|reg_A\ [16] $end
+$var wire 1 +$ \instancia_po|reg_A\ [15] $end
+$var wire 1 ,$ \instancia_po|reg_A\ [14] $end
+$var wire 1 -$ \instancia_po|reg_A\ [13] $end
+$var wire 1 .$ \instancia_po|reg_A\ [12] $end
+$var wire 1 /$ \instancia_po|reg_A\ [11] $end
+$var wire 1 0$ \instancia_po|reg_A\ [10] $end
+$var wire 1 1$ \instancia_po|reg_A\ [9] $end
+$var wire 1 2$ \instancia_po|reg_A\ [8] $end
+$var wire 1 3$ \instancia_po|reg_A\ [7] $end
+$var wire 1 4$ \instancia_po|reg_A\ [6] $end
+$var wire 1 5$ \instancia_po|reg_A\ [5] $end
+$var wire 1 6$ \instancia_po|reg_A\ [4] $end
+$var wire 1 7$ \instancia_po|reg_A\ [3] $end
+$var wire 1 8$ \instancia_po|reg_A\ [2] $end
+$var wire 1 9$ \instancia_po|reg_A\ [1] $end
+$var wire 1 :$ \instancia_po|reg_A\ [0] $end
+$var wire 1 ;$ \ALT_INV_KEY[2]~input_o\ $end
+$var wire 1 <$ \ALT_INV_KEY[3]~input_o\ $end
+$var wire 1 =$ \ALT_INV_KEY[1]~input_o\ $end
+$var wire 1 >$ \instancia_po|ALT_INV_reg_B\ [15] $end
+$var wire 1 ?$ \instancia_po|ALT_INV_reg_B\ [14] $end
+$var wire 1 @$ \instancia_po|ALT_INV_reg_B\ [13] $end
+$var wire 1 A$ \instancia_po|ALT_INV_reg_B\ [12] $end
+$var wire 1 B$ \instancia_po|ALT_INV_reg_B\ [11] $end
+$var wire 1 C$ \instancia_po|ALT_INV_reg_B\ [10] $end
+$var wire 1 D$ \instancia_po|ALT_INV_reg_B\ [9] $end
+$var wire 1 E$ \instancia_po|ALT_INV_reg_B\ [8] $end
+$var wire 1 F$ \instancia_po|ALT_INV_reg_B\ [7] $end
+$var wire 1 G$ \instancia_po|ALT_INV_reg_B\ [6] $end
+$var wire 1 H$ \instancia_po|ALT_INV_reg_B\ [5] $end
+$var wire 1 I$ \instancia_po|ALT_INV_reg_B\ [4] $end
+$var wire 1 J$ \instancia_po|ALT_INV_reg_B\ [3] $end
+$var wire 1 K$ \instancia_po|ALT_INV_reg_B\ [2] $end
+$var wire 1 L$ \instancia_po|ALT_INV_reg_B\ [1] $end
+$var wire 1 M$ \instancia_po|ALT_INV_reg_B\ [0] $end
+$var wire 1 N$ \instancia_po|ALT_INV_resultado_igual_0~10_combout\ $end
+$var wire 1 O$ \instancia_po|ALT_INV_resultado_igual_0~9_combout\ $end
+$var wire 1 P$ \instancia_po|ALT_INV_resultado_igual_0~8_combout\ $end
+$var wire 1 Q$ \instancia_pc|ALT_INV_estado_atual.estado_ocioso~q\ $end
+$var wire 1 R$ \instancia_po|ALT_INV_resultado_igual_0~7_combout\ $end
+$var wire 1 S$ \instancia_po|ALT_INV_resultado_igual_0~6_combout\ $end
+$var wire 1 T$ \instancia_po|ALT_INV_resultado_igual_0~5_combout\ $end
+$var wire 1 U$ \instancia_po|ALT_INV_resultado_igual_0~4_combout\ $end
+$var wire 1 V$ \instancia_po|ALT_INV_resultado_igual_0~3_combout\ $end
+$var wire 1 W$ \instancia_po|ALT_INV_resultado_igual_0~2_combout\ $end
+$var wire 1 X$ \instancia_po|ALT_INV_resultado_igual_0~1_combout\ $end
+$var wire 1 Y$ \instancia_po|ALT_INV_resultado_igual_0~0_combout\ $end
+$var wire 1 Z$ \instancia_pc|ALT_INV_estado_atual.estado_ajustar~q\ $end
+$var wire 1 [$ \instancia_pc|ALT_INV_estado_atual.estado_subtrair~q\ $end
+$var wire 1 \$ \instancia_pc|ALT_INV_estado_atual.estado_carregar~q\ $end
+$var wire 1 ]$ \instancia_po|ALT_INV_Equal0~3_combout\ $end
+$var wire 1 ^$ \instancia_po|ALT_INV_Equal0~2_combout\ $end
+$var wire 1 _$ \instancia_po|ALT_INV_Equal0~1_combout\ $end
+$var wire 1 `$ \instancia_po|ALT_INV_Equal0~0_combout\ $end
+$var wire 1 a$ \instancia_po|ALT_INV_LessThan0~18_combout\ $end
+$var wire 1 b$ \instancia_po|ALT_INV_LessThan0~17_combout\ $end
+$var wire 1 c$ \instancia_po|ALT_INV_LessThan0~16_combout\ $end
+$var wire 1 d$ \instancia_po|ALT_INV_LessThan0~15_combout\ $end
+$var wire 1 e$ \instancia_po|ALT_INV_LessThan0~14_combout\ $end
+$var wire 1 f$ \instancia_po|ALT_INV_LessThan0~13_combout\ $end
+$var wire 1 g$ \instancia_po|ALT_INV_LessThan0~12_combout\ $end
+$var wire 1 h$ ALT_INV_reg_entrada_A [15] $end
+$var wire 1 i$ ALT_INV_reg_entrada_A [14] $end
+$var wire 1 j$ ALT_INV_reg_entrada_A [13] $end
+$var wire 1 k$ ALT_INV_reg_entrada_A [12] $end
+$var wire 1 l$ ALT_INV_reg_entrada_A [11] $end
+$var wire 1 m$ ALT_INV_reg_entrada_A [10] $end
+$var wire 1 n$ ALT_INV_reg_entrada_A [9] $end
+$var wire 1 o$ ALT_INV_reg_entrada_A [8] $end
+$var wire 1 p$ ALT_INV_reg_entrada_A [7] $end
+$var wire 1 q$ ALT_INV_reg_entrada_A [6] $end
+$var wire 1 r$ ALT_INV_reg_entrada_A [5] $end
+$var wire 1 s$ ALT_INV_reg_entrada_A [4] $end
+$var wire 1 t$ ALT_INV_reg_entrada_A [3] $end
+$var wire 1 u$ ALT_INV_reg_entrada_A [2] $end
+$var wire 1 v$ ALT_INV_reg_entrada_A [1] $end
+$var wire 1 w$ ALT_INV_reg_entrada_A [0] $end
+$var wire 1 x$ ALT_INV_reg_entrada_B [15] $end
+$var wire 1 y$ ALT_INV_reg_entrada_B [14] $end
+$var wire 1 z$ ALT_INV_reg_entrada_B [13] $end
+$var wire 1 {$ ALT_INV_reg_entrada_B [12] $end
+$var wire 1 |$ ALT_INV_reg_entrada_B [11] $end
+$var wire 1 }$ ALT_INV_reg_entrada_B [10] $end
+$var wire 1 ~$ ALT_INV_reg_entrada_B [9] $end
+$var wire 1 !% ALT_INV_reg_entrada_B [8] $end
+$var wire 1 "% ALT_INV_reg_entrada_B [7] $end
+$var wire 1 #% ALT_INV_reg_entrada_B [6] $end
+$var wire 1 $% ALT_INV_reg_entrada_B [5] $end
+$var wire 1 %% ALT_INV_reg_entrada_B [4] $end
+$var wire 1 &% ALT_INV_reg_entrada_B [3] $end
+$var wire 1 '% ALT_INV_reg_entrada_B [2] $end
+$var wire 1 (% ALT_INV_reg_entrada_B [1] $end
+$var wire 1 )% ALT_INV_reg_entrada_B [0] $end
+$var wire 1 *% \instancia_po|ALT_INV_LessThan0~11_combout\ $end
+$var wire 1 +% \instancia_po|ALT_INV_LessThan0~10_combout\ $end
+$var wire 1 ,% \instancia_po|ALT_INV_LessThan0~9_combout\ $end
+$var wire 1 -% \instancia_po|ALT_INV_LessThan0~8_combout\ $end
+$var wire 1 .% \instancia_po|ALT_INV_LessThan0~7_combout\ $end
+$var wire 1 /% \instancia_po|ALT_INV_LessThan0~6_combout\ $end
+$var wire 1 0% \instancia_po|ALT_INV_LessThan0~5_combout\ $end
+$var wire 1 1% \instancia_po|ALT_INV_LessThan0~4_combout\ $end
+$var wire 1 2% \instancia_po|ALT_INV_LessThan0~3_combout\ $end
+$var wire 1 3% \instancia_po|ALT_INV_LessThan0~2_combout\ $end
+$var wire 1 4% \instancia_po|ALT_INV_LessThan0~1_combout\ $end
+$var wire 1 5% \instancia_po|ALT_INV_LessThan0~0_combout\ $end
+$var wire 1 6% \instancia_pc|ALT_INV_estado_atual.estado_fim~q\ $end
+$var wire 1 7% \instancia_po|ALT_INV_Add2~65_sumout\ $end
+$var wire 1 8% \instancia_po|ALT_INV_Add2~61_sumout\ $end
+$var wire 1 9% \instancia_po|ALT_INV_Add2~57_sumout\ $end
+$var wire 1 :% \instancia_po|ALT_INV_Add2~53_sumout\ $end
+$var wire 1 ;% \instancia_po|ALT_INV_Add2~49_sumout\ $end
+$var wire 1 <% \instancia_po|ALT_INV_Add2~45_sumout\ $end
+$var wire 1 =% \instancia_po|ALT_INV_Add2~41_sumout\ $end
+$var wire 1 >% \instancia_po|ALT_INV_Add2~37_sumout\ $end
+$var wire 1 ?% \instancia_po|ALT_INV_Add2~33_sumout\ $end
+$var wire 1 @% \instancia_po|ALT_INV_Add2~29_sumout\ $end
+$var wire 1 A% \instancia_po|ALT_INV_Add2~25_sumout\ $end
+$var wire 1 B% \instancia_po|ALT_INV_Add2~21_sumout\ $end
+$var wire 1 C% \instancia_po|ALT_INV_Add2~17_sumout\ $end
+$var wire 1 D% \instancia_po|ALT_INV_Add2~13_sumout\ $end
+$var wire 1 E% \instancia_po|ALT_INV_Add2~9_sumout\ $end
+$var wire 1 F% \instancia_po|ALT_INV_Add2~5_sumout\ $end
+$var wire 1 G% \instancia_po|ALT_INV_Add2~1_sumout\ $end
+$var wire 1 H% \instancia_po|ALT_INV_proximo_A[10]~65_sumout\ $end
+$var wire 1 I% \instancia_po|ALT_INV_proximo_A[9]~61_sumout\ $end
+$var wire 1 J% \instancia_po|ALT_INV_proximo_A[8]~57_sumout\ $end
+$var wire 1 K% \instancia_po|ALT_INV_proximo_A[7]~53_sumout\ $end
+$var wire 1 L% \instancia_po|ALT_INV_proximo_A[6]~49_sumout\ $end
+$var wire 1 M% \instancia_po|ALT_INV_proximo_A[3]~45_sumout\ $end
+$var wire 1 N% \instancia_po|ALT_INV_proximo_A[2]~41_sumout\ $end
+$var wire 1 O% \instancia_po|ALT_INV_proximo_A[1]~37_sumout\ $end
+$var wire 1 P% \instancia_po|ALT_INV_proximo_A[0]~33_sumout\ $end
+$var wire 1 Q% \instancia_po|ALT_INV_proximo_A[13]~29_sumout\ $end
+$var wire 1 R% \instancia_po|ALT_INV_proximo_A[12]~25_sumout\ $end
+$var wire 1 S% \instancia_po|ALT_INV_proximo_A[11]~21_sumout\ $end
+$var wire 1 T% \instancia_po|ALT_INV_proximo_A[5]~17_sumout\ $end
+$var wire 1 U% \instancia_po|ALT_INV_proximo_A[4]~13_sumout\ $end
+$var wire 1 V% \instancia_po|ALT_INV_proximo_A[16]~9_sumout\ $end
+$var wire 1 W% \instancia_po|ALT_INV_proximo_A[15]~5_sumout\ $end
+$var wire 1 X% \instancia_po|ALT_INV_proximo_A[14]~1_sumout\ $end
+$var wire 1 Y% \instancia_po|ALT_INV_reg_A\ [16] $end
+$var wire 1 Z% \instancia_po|ALT_INV_reg_A\ [15] $end
+$var wire 1 [% \instancia_po|ALT_INV_reg_A\ [14] $end
+$var wire 1 \% \instancia_po|ALT_INV_reg_A\ [13] $end
+$var wire 1 ]% \instancia_po|ALT_INV_reg_A\ [12] $end
+$var wire 1 ^% \instancia_po|ALT_INV_reg_A\ [11] $end
+$var wire 1 _% \instancia_po|ALT_INV_reg_A\ [10] $end
+$var wire 1 `% \instancia_po|ALT_INV_reg_A\ [9] $end
+$var wire 1 a% \instancia_po|ALT_INV_reg_A\ [8] $end
+$var wire 1 b% \instancia_po|ALT_INV_reg_A\ [7] $end
+$var wire 1 c% \instancia_po|ALT_INV_reg_A\ [6] $end
+$var wire 1 d% \instancia_po|ALT_INV_reg_A\ [5] $end
+$var wire 1 e% \instancia_po|ALT_INV_reg_A\ [4] $end
+$var wire 1 f% \instancia_po|ALT_INV_reg_A\ [3] $end
+$var wire 1 g% \instancia_po|ALT_INV_reg_A\ [2] $end
+$var wire 1 h% \instancia_po|ALT_INV_reg_A\ [1] $end
+$var wire 1 i% \instancia_po|ALT_INV_reg_A\ [0] $end
+$var wire 1 j% \instancia_po|ALT_INV_reg_quociente\ [15] $end
+$var wire 1 k% \instancia_po|ALT_INV_reg_quociente\ [14] $end
+$var wire 1 l% \instancia_po|ALT_INV_reg_quociente\ [13] $end
+$var wire 1 m% \instancia_po|ALT_INV_reg_quociente\ [12] $end
+$var wire 1 n% \instancia_po|ALT_INV_reg_quociente\ [11] $end
+$var wire 1 o% \instancia_po|ALT_INV_reg_quociente\ [10] $end
+$var wire 1 p% \instancia_po|ALT_INV_reg_quociente\ [9] $end
+$var wire 1 q% \instancia_po|ALT_INV_reg_quociente\ [8] $end
+$var wire 1 r% \instancia_po|ALT_INV_reg_quociente\ [7] $end
+$var wire 1 s% \instancia_po|ALT_INV_reg_quociente\ [6] $end
+$var wire 1 t% \instancia_po|ALT_INV_reg_quociente\ [5] $end
+$var wire 1 u% \instancia_po|ALT_INV_reg_quociente\ [4] $end
+$var wire 1 v% \instancia_po|ALT_INV_reg_quociente\ [3] $end
+$var wire 1 w% \instancia_po|ALT_INV_reg_quociente\ [2] $end
+$var wire 1 x% \instancia_po|ALT_INV_reg_quociente\ [1] $end
+$var wire 1 y% \instancia_po|ALT_INV_reg_quociente\ [0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0N
+1O
+xP
+1Q
+1R
+1S
+1T
+1U
+1V
+0W
+0&!
+0'!
+0(!
+0)!
+0*!
+0+!
+0,!
+0-!
+0.!
+0/!
+00!
+01!
+02!
+03!
+04!
+05!
+06!
+07!
+18!
+09!
+0:!
+0;!
+0<!
+0=!
+0>!
+1?!
+1@!
+0A!
+1B!
+1C!
+0D!
+0E!
+0F!
+0G!
+0H!
+0I!
+1J!
+1K!
+0L!
+0M!
+0N!
+0O!
+1P!
+0Q!
+0R!
+0S!
+1T!
+0U!
+0V!
+0W!
+1X!
+0Y!
+0Z!
+0[!
+0\!
+0]!
+0^!
+0_!
+1`!
+0a!
+1b!
+0c!
+0d!
+0e!
+1f!
+0g!
+0h!
+0i!
+0j!
+0k!
+0l!
+0m!
+1n!
+0o!
+0p!
+0q!
+0r!
+1s!
+0t!
+0u!
+0v!
+0w!
+0x!
+1y!
+0z!
+0{!
+0|!
+0}!
+0~!
+1!"
+0""
+0#"
+0$"
+0%"
+0&"
+1'"
+0("
+0)"
+0*"
+0+"
+0,"
+1-"
+0."
+0/"
+00"
+01"
+02"
+13"
+04"
+05"
+06"
+07"
+08"
+19"
+0:"
+0;"
+0<"
+0="
+0>"
+1?"
+0@"
+0A"
+0B"
+0C"
+0D"
+1E"
+0F"
+0G"
+0H"
+0I"
+0J"
+1K"
+0L"
+0M"
+0N"
+0O"
+0P"
+1Q"
+0R"
+0S"
+0T"
+0U"
+0V"
+1W"
+0X"
+0Y"
+0Z"
+0["
+0\"
+1]"
+0^"
+0_"
+0`"
+0a"
+0b"
+1c"
+0d"
+0e"
+0f"
+0g"
+0h"
+0i"
+0j"
+0k"
+1l"
+0m"
+0n"
+1o"
+1p"
+1q"
+1r"
+1s"
+1t"
+1u"
+0v"
+0w"
+1x"
+1y"
+1z"
+0{"
+0|"
+0}"
+1~"
+1!#
+1"#
+1##
+0$#
+0%#
+0&#
+0'#
+0(#
+1)#
+0*#
+1+#
+0,#
+1-#
+0.#
+1/#
+00#
+11#
+02#
+13#
+04#
+15#
+06#
+17#
+08#
+19#
+0:#
+1;#
+0<#
+1=#
+0>#
+1?#
+0@#
+1A#
+0B#
+1C#
+0D#
+1E#
+0F#
+0;$
+0<$
+0=$
+0N$
+0O$
+0P$
+1Q$
+1R$
+0S$
+0T$
+0U$
+0V$
+0W$
+0X$
+0Y$
+1Z$
+1[$
+1\$
+0]$
+0^$
+0_$
+0`$
+1a$
+1b$
+1c$
+0d$
+1e$
+0f$
+1g$
+1*%
+1+%
+0,%
+0-%
+1.%
+1/%
+10%
+01%
+12%
+03%
+14%
+15%
+16%
+17%
+18%
+19%
+1:%
+1;%
+1<%
+1=%
+1>%
+1?%
+1@%
+1A%
+1B%
+1C%
+1D%
+1E%
+1F%
+1G%
+1H%
+1I%
+1J%
+1K%
+1L%
+1M%
+1N%
+1O%
+1P%
+1Q%
+1R%
+1S%
+1T%
+1U%
+1V%
+1W%
+1X%
+1"
+1#
+1$
+1%
+0>
+0?
+0@
+0A
+0B
+0C
+0D
+0E
+0F
+0G
+0H
+0I
+0J
+0K
+1L
+0M
+0X
+0Y
+0Z
+0[
+0\
+0]
+0^
+0_
+0`
+0a
+0b
+0c
+0d
+0e
+1f
+0g
+1h
+1i
+1j
+1k
+0l
+0m
+0n
+0o
+0p
+0q
+0r
+0s
+0t
+0u
+0v
+0w
+0x
+0y
+0z
+0{
+0|
+0}
+0~
+0!!
+0"!
+1#!
+0$!
+0%!
+xG#
+0H#
+0I#
+0J#
+0K#
+0L#
+0M#
+0N#
+0O#
+0P#
+0Q#
+0R#
+0S#
+0T#
+0U#
+0V#
+0W#
+0X#
+0Y#
+0Z#
+0[#
+0\#
+0]#
+0^#
+0_#
+0`#
+0a#
+0b#
+0c#
+0d#
+0e#
+0f#
+0g#
+0h#
+0i#
+0j#
+0k#
+0l#
+0m#
+0n#
+0o#
+0p#
+0q#
+0r#
+0s#
+0t#
+0u#
+0v#
+0w#
+0x#
+0y#
+0z#
+0{#
+0|#
+0}#
+0~#
+0!$
+0"$
+0#$
+0$$
+0%$
+0&$
+0'$
+0($
+0)$
+0*$
+0+$
+0,$
+0-$
+0.$
+0/$
+00$
+01$
+02$
+03$
+04$
+05$
+06$
+07$
+08$
+09$
+0:$
+1>$
+1?$
+1@$
+1A$
+1B$
+1C$
+1D$
+1E$
+1F$
+1G$
+1H$
+1I$
+1J$
+1K$
+1L$
+1M$
+1h$
+1i$
+1j$
+1k$
+1l$
+1m$
+1n$
+1o$
+1p$
+1q$
+1r$
+1s$
+1t$
+1u$
+1v$
+1w$
+1x$
+1y$
+1z$
+1{$
+1|$
+1}$
+1~$
+1!%
+1"%
+1#%
+1$%
+1%%
+1&%
+1'%
+1(%
+1)%
+1Y%
+1Z%
+1[%
+1\%
+1]%
+1^%
+1_%
+1`%
+1a%
+1b%
+1c%
+1d%
+1e%
+1f%
+1g%
+1h%
+1i%
+1j%
+1k%
+1l%
+1m%
+1n%
+1o%
+1p%
+1q%
+1r%
+1s%
+1t%
+1u%
+1v%
+1w%
+1x%
+1y%
+0&
+0'
+0(
+0)
+0*
+1+
+0,
+0-
+0.
+0/
+00
+01
+02
+03
+04
+05
+06
+07
+08
+09
+0:
+0;
+0<
+0=
+$end
+#10000
+1!
+1W
+1>!
+#20000
+0!
+0W
+0>!
+#30000
+1!
+1W
+1>!
+#40000
+0!
+0W
+0>!
+#50000
+1!
+1W
+1>!
+#60000
+0!
+0W
+0>!
+#70000
+1!
+1W
+1>!
+#80000
+0!
+0W
+0>!
+#90000
+1!
+1W
+1>!
+#100000
+0!
+0W
+0>!
+#110000
+1!
+1W
+1>!
+#120000
+0!
+0W
+0>!
+#130000
+1!
+0#
+1W
+0i
+0C!
+1>!
+1;$
+#140000
+0!
+0W
+0>!
+#150000
+1!
+1W
+1>!
+1($
+0v$
+#160000
+0!
+0W
+0>!
+#170000
+1!
+1W
+1>!
+#180000
+0!
+0W
+0>!
+#190000
+1!
+1W
+1>!
+#200000
+0!
+0W
+0>!
+#210000
+1!
+1W
+1>!
+#220000
+0!
+0W
+0>!
+#230000
+1!
+1W
+1>!
+#240000
+0!
+0W
+0>!
+#250000
+1!
+1W
+1>!
+#260000
+0!
+0W
+0>!
+#270000
+1!
+1W
+1>!
+#280000
+0!
+0W
+0>!
+#290000
+1!
+1W
+1>!
+#300000
+0!
+0W
+0>!
+#310000
+1!
+1W
+1>!
+#320000
+0!
+0W
+0>!
+#330000
+1!
+1W
+1>!
+#340000
+0!
+1#
+0W
+1i
+1C!
+0>!
+0;$
+#350000
+1!
+1W
+1>!
+#360000
+0!
+0W
+0>!
+#370000
+1!
+1W
+1>!
+#380000
+0!
+0W
+0>!
+#390000
+1!
+1W
+1>!
+#400000
+0!
+0W
+0>!
+#410000
+1!
+1W
+1>!
+#420000
+0!
+0W
+0>!
+#430000
+1!
+1W
+1>!
+#440000
+0!
+0W
+0>!
+#450000
+1!
+1W
+1>!
+#460000
+0!
+0W
+0>!
+#470000
+1!
+1W
+1>!
+#480000
+0!
+0W
+0>!
+#490000
+1!
+1W
+1>!
+#500000
+0!
+1K
+0L
+0W
+0f
+1e
+1O!
+0K!
+0>!
+#510000
+1!
+1W
+1>!
+#520000
+0!
+0W
+0>!
+#530000
+1!
+1W
+1>!
+#540000
+0!
+0W
+0>!
+#550000
+1!
+1W
+1>!
+#560000
+0!
+0"
+0W
+0h
+0B!
+0>!
+1<$
+#570000
+1!
+1W
+1>!
+1e#
+0'%
+0P!
+1Q!
+0!#
+1_$
+00%
+11%
+1R!
+0##
+1]$
+0/%
+1e!
+0a$
+08!
+1F#
+0#!
+0+
+17!
+1$!
+1,
+#580000
+0!
+0W
+0>!
+#590000
+1!
+1W
+1>!
+#600000
+0!
+0W
+0>!
+#610000
+1!
+1W
+1>!
+#620000
+0!
+0W
+0>!
+#630000
+1!
+1W
+1>!
+#640000
+0!
+0W
+0>!
+#650000
+1!
+1W
+1>!
+#660000
+0!
+0W
+0>!
+#670000
+1!
+1W
+1>!
+#680000
+0!
+0W
+0>!
+#690000
+1!
+1W
+1>!
+#700000
+0!
+0W
+0>!
+#710000
+1!
+1W
+1>!
+#720000
+0!
+0W
+0>!
+#730000
+1!
+1W
+1>!
+#740000
+0!
+0W
+0>!
+#750000
+1!
+1W
+1>!
+#760000
+0!
+1"
+0W
+1h
+1B!
+0>!
+0<$
+#770000
+1!
+1W
+1>!
+#780000
+0!
+0W
+0>!
+#790000
+1!
+1W
+1>!
+#800000
+0!
+0W
+0>!
+#810000
+1!
+0$
+1W
+0j
+0f!
+1>!
+1=$
+#820000
+0!
+0W
+0>!
+#830000
+1!
+1W
+1>!
+#840000
+0!
+0W
+0>!
+#850000
+1!
+1W
+1>!
+#860000
+0!
+0W
+0>!
+#870000
+1!
+1W
+1>!
+#880000
+0!
+0W
+0>!
+#890000
+1!
+1W
+1>!
+#900000
+0!
+0W
+0>!
+#910000
+1!
+1W
+1>!
+#920000
+0!
+0W
+0>!
+#930000
+1!
+1W
+1>!
+#940000
+0!
+0W
+0>!
+#950000
+1!
+1W
+1>!
+#960000
+0!
+0W
+0>!
+#970000
+1!
+1W
+1>!
+#980000
+0!
+0W
+0>!
+#990000
+1!
+1W
+1>!
+#1000000

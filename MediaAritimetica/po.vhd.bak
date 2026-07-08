@@ -1,0 +1,51 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+entity po is
+    port (
+        clock     : in  std_logic;
+        reset     : in  std_logic;
+        dado_Y    : in  std_logic_vector(15 downto 0);
+        sel_disp  : in  std_logic;
+        saida_mux : out std_logic_vector(15 downto 0) -- Dados direcionados aos decodificadores
+    );
+end entity;
+
+architecture comportamento of po is
+    -- Constante X com os 4 últimos dígitos da matrícula (7193)
+    constant X_MATRICULA : unsigned(15 downto 0) := to_unsigned(7193, 16);
+    
+    signal reg_Y         : unsigned(15 downto 0) := (others => '0');
+    signal reg_media     : unsigned(15 downto 0) := (others => '0');
+    
+    signal fio_soma      : unsigned(15 downto 0);
+    signal fio_divisao   : unsigned(15 downto 0);
+begin
+
+    -- Registradores síncronos de dados
+    process(clock, reset)
+    begin
+        if reset = '1' then
+            reg_Y     <= (others => '0');
+            reg_media <= (others => '0');
+        elsif rising_edge(clock) then
+            reg_Y <= unsigned(dado_Y);
+            
+            -- Armazena o cálculo da média
+            reg_media <= fio_divisao;
+        end if;
+    end process;
+
+    -- Bloco aritmético combinacional
+    fio_soma    <= X_MATRICULA + reg_Y;
+    
+    -- Divisão exata por 2 usando deslocamento lógico de 1 bit à direita (Shift Right)
+    fio_divisao <= shift_right(fio_soma, 1);
+
+    -- Multiplexador de Saída:
+    -- sel_disp = '0' -> Exibe a entrada Y atual digitada nas chaves
+    -- sel_disp = '1' -> Trava e exibe a média calculada no display
+    saida_mux <= std_logic_vector(reg_media) when sel_disp = '1' else std_logic_vector(reg_Y);
+
+end architecture;

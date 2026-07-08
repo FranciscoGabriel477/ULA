@@ -1,0 +1,54 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity Registradores is
+    port (
+        CLOCK_50  : in  std_logic;                     -- Clock interno de 50MHz da placa
+        SW        : in  std_logic_vector(17 downto 0); -- Chaves: SW(15..0) dados, SW(17..15) endereço
+        KEY       : in  std_logic_vector(3 downto 0);  -- Botões: KEY(0) rst, KEY(1) ler, KEY(2) escrever
+        LEDR      : out std_logic_vector(15 downto 0)  -- LEDs vermelhos para ver o vetor de exibição
+    );
+end entity;
+
+architecture arq of Registradores is
+
+    -- Declaração do Componente da Parte de Controle
+    component pc
+        port (
+            clk           : in  std_logic;
+            rst           : in  std_logic;
+            btn_ler       : in  std_logic;
+            btn_escrever  : in  std_logic;
+            w_en          : out std_logic;
+            rd_en         : out std_logic
+        );
+    end component;
+
+    -- Declaração do Componente da Parte Operacional
+    component po
+        port (
+            clk          : in  std_logic;
+            rst          : in  std_logic;
+            w_en         : in  std_logic;
+            rd_en        : in  std_logic;
+            sel_reg      : in  std_logic_vector(2 downto 0);
+            w_data       : in  std_logic_vector(15 downto 0);
+            out_exibicao : out std_logic_vector(15 downto 0)
+        );
+    end component;
+
+    -- Sinais internos para interconectar as portas
+    signal fio_w_en   : std_logic;
+    signal fio_rd_en  : std_logic;
+    signal sig_btn_rd : std_logic;
+    signal sig_btn_wr : std_logic;
+    signal sig_rst    : std_logic;
+
+begin
+
+    -- Ajuste de lógica dos botões da DE2-115 (Inversão de Active-Low para Active-High)
+    sig_rst    <= not KEY(0); -- KEY0 será o Reset
+    sig_btn_rd <= not KEY(1); -- KEY1 será o comando de Ler
+    sig_btn_wr <= not KEY(2); -- KEY2 será o comando de Escrever
+
+    -- Instanciação

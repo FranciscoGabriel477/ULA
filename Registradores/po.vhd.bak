@@ -1,0 +1,45 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all; -- Necessário para converter std_logic_vector em inteiro
+
+entity po is
+    port (
+        clk          : in  std_logic;
+        rst          : in  std_logic;
+        w_en         : in  std_logic;
+        rd_en        : in  std_logic;
+        sel_reg      : in  std_logic_vector(2 downto 0);   -- Seletor de 3 bits (acessa os 8 registradores)
+        w_data       : in  std_logic_vector(15 downto 0);  -- Conteúdo a ser gravado (16 bits)
+        out_exibicao : out std_logic_vector(15 downto 0)   -- Conteúdo exibido na leitura
+    );
+end entity;
+
+architecture arq of po is
+    -- Definição do banco de 8 registradores de 16 bits cada
+    type banco_registradores is array (0 to 7) of std_logic_vector(15 downto 0);
+    signal reg_banco : banco_registradores := (others => (others => '0'));
+begin
+
+    process(clk, rst)
+    begin
+        if rst = '1' then
+            -- Zera todos os registradores no reset
+            reg_banco <= (others => (others => '0'));
+            out_exibicao <= (others => '0');
+            
+        elsif rising_edge(clk) then
+            -- Lógica de Escrita
+            if w_en = '1' then
+                reg_banco(to_integer(unsigned(sel_reg))) <= w_data;
+            end if;
+
+            -- Lógica de Leitura (Registrada para estabilidade na placa)
+            if rd_en = '1' then
+                out_exibicao <= reg_banco(to_integer(unsigned(sel_reg)));
+            else
+                out_exibicao <= (others => '0'); -- Apaga os leds se não estiver lendo (opcional)
+            end if;
+        end if;
+    end process;
+
+end arq;

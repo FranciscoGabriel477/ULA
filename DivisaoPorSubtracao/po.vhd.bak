@@ -1,0 +1,72 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all; -- Necessário para converter std_logic_vector em inteiro/assinado
+
+entity po is
+    port (
+        clock             : in  std_logic;
+        reset             : in  std_logic;
+        dado_A            : in  std_logic_vector(15 downto 0); -- Entrada A
+        dado_B            : in  std_logic_vector(15 downto 0); -- Entrada B
+        carrega_dados     : in  std_logic;                     -- Comando vindo da PC
+        subtrai           : in  std_logic;                     -- Comando vindo da PC
+        corrige_fim       : in  std_logic;                     -- Comando vindo da PC
+        
+        erro_b_maior      : out std_logic; -- Informa a PC sobre a condição B > A
+        erro_b_zero       : out std_logic; -- Informa a PC sobre a condição B = 0
+        resultado_menor_0 : out std_logic; -- Informa a PC que o dividendo negativou
+        resultado_igual_0 : out std_logic; -- Informa a PC que a divisão foi exata
+        
+        saida_quociente   : out std_logic_vector(15 downto 0);
+        saida_resto       : out std_logic_vector(15 downto 0)
+    );
+end entity;
+
+architecture comportamento of po is
+    -- Registradores internos (usamos 17 bits assinados para capturar o sinal negativo com segurança)
+    signal reg_A          : signed(16 downto 0) := (others => '0');
+    signal reg_B          : signed(16 downto 0) := (others => '0');
+    signal reg_quociente  : unsigned(15 downto 0) := (others => '0');
+begin
+
+    -- Verificações combinacionais de erro enviadas para a PC
+    erro_b_maior <= '1' when (unsigned(dado_B) > unsigned(dado_A)) else '0';
+    erro_b_zero  <= '1' when (unsigned(dado_B) = 0) else '0';
+    
+    -- Verificações do estado da subtração enviadas para a PC
+    resultado_menor_0 <= '1' when (reg_A < 0) else '0';
+    resultado_igual_0 <= '1' when (reg_A = 0) else '0';
+
+    -- Processo síncrono que manipula os dados matemáticos
+    process(clock, reset)
+    begin
+        if reset = '1' then
+            reg_A         <= (others => '0');
+            reg_B         <= (others => '0');
+            reg_quociente <= (others => '0');
+        elsif rising_edge(clock) then
+            
+            if carrega_dados = '1' then
+                -- Estende com '0' na esquerda para converter para assinado positivo de 17 bits
+                reg_A         <= signed('0' & dado_A);
+                reg_B         <= signed('0' & dado_B);
+                reg_quociente <= (others => '0');
+                
+            elsif subtrai = '1' then
+                reg_A         <= reg_A - reg_B;          -- Subtração sucessiva (A - B)
+                reg_quociente <= reg_quociente + 1;      -- Incrementa o número de repetições (Quociente)
+                
+            elsif corrige_fim = '1' then
+                -- CASO (2): Se ficou negativo, desfaz a última operação somando de volta o divisor
+                reg_A         <= reg_A + reg_B;          -- Recupera o último resto positivo válido
+                reg_quociente <= reg_quociente - 1;      -- Desconsidera a última repetição incorreta
+            end if;
+            
+        end if;
+    end process;
+
+    -- Atribuição das saídas finais convertendo de volta para std_logic_vector
+    saida_quociente <= std_logic_vector(reg_quociente);
+    saida_resto     <= std_logic_vector(reg_A(15 downto 0));
+
+end comportamento;
